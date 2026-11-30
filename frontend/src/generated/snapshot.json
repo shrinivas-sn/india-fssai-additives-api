@@ -1,0 +1,2395 @@
+{
+  "meta": {
+    "regulation": "Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — Appendix A",
+    "version": "Version 2 (04.11.2024)",
+    "fetched_at": "2026-11-30T15:46:00.379Z",
+    "attribution": "Food Safety and Standards Authority of India (FSSAI), Ministry of Health & Family Welfare, Government of India (fssai.gov.in) — Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011, Appendix A (Version 2, 04.11.2024)",
+    "disclaimer": "Structured JSON extracted from FSSAI Appendix A (Version 2, 04.11.2024). Always verify regulatory notes, group provisions, and Annex-to-GMP exclusions against the official Gazette text before commercial labelling.",
+    "source": {
+      "url": "https://www.fssai.gov.in/upload/uploadfiles/files/Appendix%20A(2).pdf",
+      "pages": 360,
+      "bytes": 5377376,
+      "sha256": "038fd9876f83776d2ea83371ad9bf7d1ad2855133b0e43b73dbe0fe72a4f9ada",
+      "last_modified": "Wed, 26 Aug 2026 08:57:41 GMT",
+      "etag": "\"6a8eaa85-520d60\""
+    },
+    "counts": {
+      "categories": 276,
+      "additives": 393,
+      "provisions": 3318,
+      "groups": 17,
+      "notes": 334,
+      "functional_classes": 27,
+      "gmp_additives": 184,
+      "gmp_exclusions": 90
+    }
+  },
+  "top_categories": [
+    {
+      "code": "1.0",
+      "name": "Dairy products and analogues, excluding products of food category 2.0",
+      "level": 1,
+      "parent_code": null,
+      "description": "Includes all types of dairy products that are derived from the milk of healthy milch animal(s) (e.g. cow, sheep, goat, and buffalo). In this category, a “plain” product is one that is not flavoured, nor contains fruit, vegetables or other non-dairy ingredients, nor is mixed with other non-dairy ingredients, unless permitted by relevant standards. Analogues are products in which milk fat has been partially or wholly replaced by vegetable fats or oils.",
+      "gmp_excluded": false,
+      "table_number": 1,
+      "direct_provision_count": 0,
+      "child_count": 8
+    },
+    {
+      "code": "2.0",
+      "name": "Fats and oils, and fat emulsions",
+      "level": 1,
+      "parent_code": null,
+      "description": "Includes all fat-based products that are derived from vegetable, animal or marine sources, or their mixtures.",
+      "gmp_excluded": false,
+      "table_number": 2,
+      "direct_provision_count": 0,
+      "child_count": 4
+    },
+    {
+      "code": "3.0",
+      "name": "Edible ices, including sherbet and sorbet",
+      "level": 1,
+      "parent_code": null,
+      "description": "This category includes water-based frozen desserts, confections and novelties, such as fruit sorbet, and flavoured ice. Frozen desserts containing primarily dairy ingredients are included in food category1.7.",
+      "gmp_excluded": false,
+      "table_number": 3,
+      "direct_provision_count": 0,
+      "child_count": 0
+    },
+    {
+      "code": "4.0",
+      "name": "Fruits and vegetables (including mushrooms and fungi, roots and tubers, pulses and legumes, and aloe vera), seaweeds, and nuts and seeds",
+      "level": 1,
+      "parent_code": null,
+      "description": "This major category is divided into two categories: 4.1(Fruit) and 4.2 (Vegetables (including mushrooms and fungi, roots and tubers, pulses and legumes, and aloe vera), seaweeds, and nuts and seeds). Each of these categories is further divided into sub-categories for fresh and processed products.",
+      "gmp_excluded": false,
+      "table_number": 4,
+      "direct_provision_count": 0,
+      "child_count": 2
+    },
+    {
+      "code": "5.0",
+      "name": "Confectionery",
+      "level": 1,
+      "parent_code": null,
+      "description": "Includes all cocoa and chocolate products (5.1), other confectionery products that may or may not contain cocoa (5.2), chewing gum (5.3), and decorations and icings (5.4), or foods produced solely with any combination of foods conforming to these sub-categories.",
+      "gmp_excluded": false,
+      "table_number": 5,
+      "direct_provision_count": 3,
+      "child_count": 4
+    },
+    {
+      "code": "6.0",
+      "name": "Cereals and cereal products, derived from cereal grains, from roots and tubers, pulses, legumes and pith or soft core of palm tree, excluding bakery wares of food category 7.0",
+      "level": 1,
+      "parent_code": null,
+      "description": "Includes unprocessed (6.1) and various processed forms of cereal and cereal-based products.",
+      "gmp_excluded": false,
+      "table_number": 6,
+      "direct_provision_count": 0,
+      "child_count": 8
+    },
+    {
+      "code": "7.0",
+      "name": "Bakery wares",
+      "level": 1,
+      "parent_code": null,
+      "description": "Includes categories for bread and ordinary bakery wares (7.1) and for sweet, salty and savoury fine bakery wares (7.2).",
+      "gmp_excluded": false,
+      "table_number": 7,
+      "direct_provision_count": 8,
+      "child_count": 2
+    },
+    {
+      "code": "8.0",
+      "name": "Meat and meat products including poultry",
+      "level": 1,
+      "parent_code": null,
+      "description": "This category includes all types of meat and poultry products, in pieces and cuts or comminutes fresh (8.1) and processed (8.2 and 8.3).",
+      "gmp_excluded": false,
+      "table_number": 8,
+      "direct_provision_count": 0,
+      "child_count": 4
+    },
+    {
+      "code": "9.0",
+      "name": "Fish and fish products, including molluscs, crustaceans, and echinoderms",
+      "level": 1,
+      "parent_code": null,
+      "description": "This broad category is divided into categories for fresh fish (9.1) and various processed fish products (9.2– 9.4). This category includes aquatic vertebrates (e.g. fish) and aquatic invertebrates (e.g. jellyfish), as well as molluscs (e.g. clams, snails), crustaceans (e.g. shrimp, crab, lobster), and echinoderms (e.g. sea urchins, sea cucumbers). Fish products may be treated with coatings, such as glazes and spice rubs, prior to marketing to the consumer (e.g. glazed frozen fish fillets).",
+      "gmp_excluded": false,
+      "table_number": 9,
+      "direct_provision_count": 0,
+      "child_count": 4
+    },
+    {
+      "code": "10.0",
+      "name": "Eggs and egg products",
+      "level": 1,
+      "parent_code": null,
+      "description": "Includes fresh in-shell eggs (10.1), products that may substitute for fresh eggs (10.2) and other egg products (10.3 and 10.4).",
+      "gmp_excluded": false,
+      "table_number": 10,
+      "direct_provision_count": 0,
+      "child_count": 4
+    },
+    {
+      "code": "11.0",
+      "name": "Sweeteners, including honey",
+      "level": 1,
+      "parent_code": null,
+      "description": "Includes all standardized sugars (11.1), non-standardized products (e.g. 11.2, 11.3, 11.4 and 11.6), and natural sweeteners (11.5 – honey).",
+      "gmp_excluded": false,
+      "table_number": 11,
+      "direct_provision_count": 0,
+      "child_count": 6
+    },
+    {
+      "code": "12.0",
+      "name": "Salts, spices, soups, sauces, salads and protein products",
+      "level": 1,
+      "parent_code": null,
+      "description": "This is a broad category that includes substances added to food to enhance its aroma and taste (12.1 – salt and salt substitutes; 12.2 – herbs, spices, seasonings and condiments (e.g. seasoning for instant noodles);12.3 – vinegars; and 12.4 - mustards), certain prepared foods (12.5 – soups and broths; 12.6 – sauces and like products; and 12.7 – salads (e.g. macaroni salad, potato salad) and sandwich spreads, excluding cocoa and nut-based spreads of food categories 4.2.2.5 and 5.1.3)), and products composed primarily of protein that are derived from soybeans or from other sources (e.g. milk, cereal, or vegetables) (12.9 –soybean based seasonings and condiments; and 12.10 – protein products other than from soybeans).",
+      "gmp_excluded": false,
+      "table_number": 12,
+      "direct_provision_count": 0,
+      "child_count": 10
+    },
+    {
+      "code": "13.0",
+      "name": "Foodstuffs intended for particular nutritional uses",
+      "level": 1,
+      "parent_code": null,
+      "description": null,
+      "gmp_excluded": false,
+      "table_number": 13,
+      "direct_provision_count": 1,
+      "child_count": 6
+    },
+    {
+      "code": "14.0",
+      "name": "Beverages, excluding dairy products",
+      "level": 1,
+      "parent_code": null,
+      "description": null,
+      "gmp_excluded": false,
+      "table_number": 14,
+      "direct_provision_count": 0,
+      "child_count": 2
+    },
+    {
+      "code": "15.0",
+      "name": "Ready-to-eat savouries",
+      "level": 1,
+      "parent_code": null,
+      "description": "Includes all types of savoury snack foods.",
+      "gmp_excluded": false,
+      "table_number": 15,
+      "direct_provision_count": 0,
+      "child_count": 3
+    },
+    {
+      "code": "16.0",
+      "name": "Prepared foods",
+      "level": 1,
+      "parent_code": null,
+      "description": "These foods are not included in the other food categories (1-15) and shall be considered on a case-bycasebasis. Prepared foods are mixtures of multiple components (e.g. meat, sauce, grain, cheese, vegetables); the components are included in other food categories. Prepared foods require minimal preparation by the consumer (e.g. heating, thawing, rehydrating).e.g. pav- bhaji, ready-to-eat dishes, biryani,curried rice, sandwiches (filling with egg /chicken/vegetarian sandwiches etc.), burgers, fish burgers, pizza etc. Provisions for additives will be listed in this food category in these regulations only if the additive is needed: (i) solely to have a technological function in the prepared food as sold to the consumer; or (ii) at a use level that has an intentional technological function in the prepared food that exceeds the use level that can be accounted for by carry-over from the individual components",
+      "gmp_excluded": false,
+      "table_number": 16,
+      "direct_provision_count": 0,
+      "child_count": 0
+    }
+  ],
+  "featured_additives": [
+    {
+      "ins": "211",
+      "name": "Sodium benzoate",
+      "aliases": [],
+      "groups": [
+        "BENZOATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 61,
+      "group_memberships": [
+        {
+          "group": "BENZOATES",
+          "member_count": 4
+        }
+      ],
+      "gmp_provision": null,
+      "total_provisions": 61,
+      "provisions": [
+        {
+          "table": 1,
+          "category_code": "1.7",
+          "category_name": "Dairy-based desserts",
+          "max_level": "300 mg/kg",
+          "via_group": "BENZOATES",
+          "listed_name": "BENZOATES",
+          "notes": [
+            "13"
+          ]
+        },
+        {
+          "table": 2,
+          "category_code": "2.2.2",
+          "category_name": "Fat spreads, dairy fat spreads and blended spreads",
+          "max_level": "1,000mg/kg",
+          "via_group": "BENZOATES",
+          "listed_name": "BENZOATES",
+          "notes": [
+            "13"
+          ]
+        },
+        {
+          "table": 2,
+          "category_code": "2.3",
+          "category_name": "Fat emulsions mainly of type oil-in-water, including mixed and/or flavoured products based on fat emulsions",
+          "max_level": "1,000 mg/kg",
+          "via_group": "BENZOATES",
+          "listed_name": "BENZOATES",
+          "notes": [
+            "13"
+          ]
+        },
+        {
+          "table": 2,
+          "category_code": "2.4",
+          "category_name": "Fat-based desserts excluding dairy-based dessert products of food category 1.7",
+          "max_level": "1,000 mg/kg",
+          "via_group": "BENZOATES",
+          "listed_name": "BENZOATES",
+          "notes": [
+            "13"
+          ]
+        },
+        {
+          "table": 2,
+          "category_code": "2.4.1",
+          "category_name": "Coco based spreads, including fillings",
+          "max_level": "1,500 mg/kg",
+          "via_group": "BENZOATES",
+          "listed_name": "BENZOATES",
+          "notes": [
+            "13"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.1",
+          "category_name": "Frozen fruit",
+          "max_level": "250 mg/kg",
+          "via_group": "BENZOATES",
+          "listed_name": "BENZOATES",
+          "notes": [
+            "13"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.5",
+          "category_name": "Jams, jellies, marmalades, fruit bar/toffee and fruit cheese",
+          "max_level": "1,000 mg/kg",
+          "via_group": "BENZOATES",
+          "listed_name": "BENZOATES",
+          "notes": [
+            "13"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.6",
+          "category_name": "Fruit-based spreads (e.g. chutney) excluding products of food-category 4.1.2.5",
+          "max_level": "250 mg/kg",
+          "via_group": "BENZOATES",
+          "listed_name": "BENZOATES",
+          "notes": [
+            "13"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.7",
+          "category_name": "Candied fruit",
+          "max_level": "1,000 mg/kg",
+          "via_group": "BENZOATES",
+          "listed_name": "BENZOATES",
+          "notes": [
+            "13"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.8",
+          "category_name": "Fruit preparations, including pulp, purees, fruit toppings and coconut milk",
+          "max_level": "1,000 mg/kg",
+          "via_group": "BENZOATES",
+          "listed_name": "BENZOATES",
+          "notes": [
+            "13"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.10",
+          "category_name": "Fermented fruit products",
+          "max_level": "1,000 mg/kg",
+          "via_group": "BENZOATES",
+          "listed_name": "BENZOATES",
+          "notes": [
+            "13"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.11",
+          "category_name": "Fruit fillings for pastries",
+          "max_level": "1,000 mg/kg",
+          "via_group": "BENZOATES",
+          "listed_name": "BENZOATES",
+          "notes": [
+            "13"
+          ]
+        }
+      ],
+      "notes_legend": {
+        "1": "As adipic acid.",
+        "3": "For use in surface treatment only.",
+        "13": "As benzoic acid.",
+        "23": "As iron.",
+        "82": "Except for use in shrimp (Crangon crangon and Crangon vulgaris) at 6,000 mg/kg.",
+        "91": "Singly or in combination: benzoates and sorbates.",
+        "120": "Except for use in caviar at 2,500 mg/kg.",
+        "124": "For use in products containing less than 7% ethanol only.",
+        "127": "On the served to the consumer basis.",
+        "301": "Interim maximum level."
+      }
+    },
+    {
+      "ins": "319",
+      "name": "Tertiary butylhydroquinon e (TBHQ)",
+      "aliases": [
+        "TBHQ",
+        "Tertiary butylhydroquin one",
+        "Tertiary butylhydroqui none (TBHQ)",
+        "Tertiary butylhydroquin one (TBHQ)",
+        "Tertiary butylhydroquinon",
+        "Tertiary butyl hydroquinone"
+      ],
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 21,
+      "group_memberships": [],
+      "gmp_provision": null,
+      "total_provisions": 21,
+      "provisions": [
+        {
+          "table": 1,
+          "category_code": "1.3.2.1",
+          "category_name": "Non - dairy based beverage whitener",
+          "max_level": "100 mg/kg",
+          "via_group": null,
+          "listed_name": "Tertiary butylhydroquinon e (TBHQ)",
+          "notes": [
+            "15",
+            "195"
+          ]
+        },
+        {
+          "table": 2,
+          "category_code": "2.1.2",
+          "category_name": "Vegetable oils and fats",
+          "max_level": "200 mg/kg",
+          "via_group": null,
+          "listed_name": "TBHQ",
+          "notes": [
+            "15",
+            "130"
+          ]
+        },
+        {
+          "table": 2,
+          "category_code": "2.1.3",
+          "category_name": "Lard, tallow, fish oil, and other animal fats",
+          "max_level": "200 mg/kg",
+          "via_group": null,
+          "listed_name": "TBHQ",
+          "notes": [
+            "15",
+            "130"
+          ]
+        },
+        {
+          "table": 2,
+          "category_code": "2.2.2",
+          "category_name": "Fat spreads, dairy fat spreads and blended spreads",
+          "max_level": "200 mg/kg",
+          "via_group": null,
+          "listed_name": "TBHQ",
+          "notes": [
+            "15",
+            "130"
+          ]
+        },
+        {
+          "table": 2,
+          "category_code": "2.3",
+          "category_name": "Fat emulsions mainly of type oil-in-water, including mixed and/or flavoured products based on fat emulsions",
+          "max_level": "200 mg/kg",
+          "via_group": null,
+          "listed_name": "Tertiary butylhydroquin one",
+          "notes": [
+            "15",
+            "130"
+          ]
+        },
+        {
+          "table": 5,
+          "category_code": "5.1.3",
+          "category_name": "Cocoa and chocolate products",
+          "max_level": "200 mg/kg",
+          "via_group": null,
+          "listed_name": "TBHQ",
+          "notes": [
+            "15",
+            "130",
+            "141"
+          ]
+        },
+        {
+          "table": 5,
+          "category_code": "5.2",
+          "category_name": "Confectionery including hard and soft candy, nougats, etc. other than food categories",
+          "max_level": "200 mg/kg",
+          "via_group": null,
+          "listed_name": "Tertiary butylhydroqui none (TBHQ)",
+          "notes": [
+            "15",
+            "130"
+          ]
+        },
+        {
+          "table": 5,
+          "category_code": "5.3",
+          "category_name": "Chewing gum",
+          "max_level": "400 mg/kg",
+          "via_group": null,
+          "listed_name": "Tertiary butylhydroqui none (TBHQ)",
+          "notes": [
+            "130"
+          ]
+        },
+        {
+          "table": 5,
+          "category_code": "5.4",
+          "category_name": "Decorations (e.g. for fine bakery wares), toppings (non-fruit), and sweet sauces",
+          "max_level": "200 mg/kg",
+          "via_group": null,
+          "listed_name": "Tertiary butylhydroqui none (TBHQ)",
+          "notes": []
+        },
+        {
+          "table": 6,
+          "category_code": "6.4.3",
+          "category_name": "Pre-cooked pastas and noodles and like products",
+          "max_level": "200 mg/kg",
+          "via_group": null,
+          "listed_name": "Tertiary butylhydroquin one (TBHQ)",
+          "notes": [
+            "130",
+            "15"
+          ]
+        },
+        {
+          "table": 6,
+          "category_code": "6.5",
+          "category_name": "Cereal and starch based desserts",
+          "max_level": "200 mg/kg",
+          "via_group": null,
+          "listed_name": "TBHQ",
+          "notes": []
+        },
+        {
+          "table": 7,
+          "category_code": "7.1.1",
+          "category_name": "Breads and rolls",
+          "max_level": "200 mg/kg",
+          "via_group": null,
+          "listed_name": "Tertiary butylhydroquin one (TBHQ)",
+          "notes": [
+            "195",
+            "15"
+          ]
+        }
+      ],
+      "notes_legend": {
+        "15": "On the fat or oil basis.",
+        "89": "For use in sandwich spreads only.",
+        "98": "For use in dust control only.",
+        "130": "Singly or in combination: butylated hydroxyanisole (INS 320), butylated hydroxytoluene (INS 321), tertiary butylated hydroquinone (INS 319), and propyl gallate (INS 310).",
+        "141": "For use in white chocolate only.",
+        "162": "For use in dehydrated products and salami-type products only.",
+        "195": "Singly or in combination: butylated hydroxyanisole (BHA, INS 320), butylated hydroxytoluene (BHT, INS 321) and tertiary butylhydroquinone (TBHQ, INS 319).",
+        "XS97": "Excluding products conforming to the standard for cooked cured pork shoulder.",
+        "XS96": "Excluding products conforming to the standard for cooked cured ham."
+      }
+    },
+    {
+      "ins": "320",
+      "name": "Butylated hydroxyanisole (BHA)",
+      "aliases": [
+        "Butylated hydroxyanisol e (BHA)",
+        "Butylatedhydrox yanisole (BHA)"
+      ],
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 29,
+      "group_memberships": [],
+      "gmp_provision": null,
+      "total_provisions": 29,
+      "provisions": [
+        {
+          "table": 1,
+          "category_code": "1.5.1",
+          "category_name": "Milk powder and cream powder (plain)",
+          "max_level": "100mg/kg",
+          "via_group": null,
+          "listed_name": "Butylated hydroxyanisole (BHA)",
+          "notes": [
+            "15",
+            "196"
+          ]
+        },
+        {
+          "table": 1,
+          "category_code": "1.7",
+          "category_name": "Dairy-based desserts",
+          "max_level": "200 mg/kg",
+          "via_group": null,
+          "listed_name": "Butylated hydroxyanisole (BHA)",
+          "notes": []
+        },
+        {
+          "table": 2,
+          "category_code": "2.1.1",
+          "category_name": "Butter oil, anhydrous milk fat, ghee",
+          "max_level": "175mg/kg",
+          "via_group": null,
+          "listed_name": "Butylated hydroxyanisole (BHA)",
+          "notes": [
+            "15",
+            "171",
+            "133"
+          ]
+        },
+        {
+          "table": 2,
+          "category_code": "2.1.3",
+          "category_name": "Lard, tallow, fish oil, and other animal fats",
+          "max_level": "200 mg/kg",
+          "via_group": null,
+          "listed_name": "Butylated hydroxyanisole (BHA)",
+          "notes": [
+            "130",
+            "15"
+          ]
+        },
+        {
+          "table": 2,
+          "category_code": "2.2.2",
+          "category_name": "Fat spreads, dairy fat spreads and blended spreads",
+          "max_level": "200mg/kg",
+          "via_group": null,
+          "listed_name": "Butylated hydroxyanisole (BHA)",
+          "notes": [
+            "130",
+            "15"
+          ]
+        },
+        {
+          "table": 2,
+          "category_code": "2.3",
+          "category_name": "Fat emulsions mainly of type oil-in-water, including mixed and/or flavoured products based on fat emulsions",
+          "max_level": "200mg/kg",
+          "via_group": null,
+          "listed_name": "Butylated hydroxyanisole (BHA)",
+          "notes": [
+            "130",
+            "15"
+          ]
+        },
+        {
+          "table": 2,
+          "category_code": "2.4",
+          "category_name": "Fat-based desserts excluding dairy-based dessert products of food category 1.7",
+          "max_level": "200 mg/kg",
+          "via_group": null,
+          "listed_name": "Butylated hydroxyanisole (BHA)",
+          "notes": [
+            "130",
+            "15"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.2.2.2",
+          "category_name": "Dried vegetables (including mushrooms and fungi, roots and tubers, pulses and legumes, and aloe vera), seaweeds, and nuts and seeds",
+          "max_level": "200 mg/kg",
+          "via_group": null,
+          "listed_name": "Butylated hydroxyanisole (BHA)",
+          "notes": [
+            "196",
+            "15",
+            "76"
+          ]
+        },
+        {
+          "table": 5,
+          "category_code": "5.1.3",
+          "category_name": "Cocoa and chocolate products",
+          "max_level": "200 mg/kg",
+          "via_group": null,
+          "listed_name": "Butylated hydroxyanisol e (BHA)",
+          "notes": [
+            "130",
+            "141",
+            "15"
+          ]
+        },
+        {
+          "table": 5,
+          "category_code": "5.2",
+          "category_name": "Confectionery including hard and soft candy, nougats, etc. other than food categories",
+          "max_level": "200mg/kg",
+          "via_group": null,
+          "listed_name": "Butylated hydroxyanisol e (BHA)",
+          "notes": [
+            "130",
+            "15"
+          ]
+        },
+        {
+          "table": 5,
+          "category_code": "5.3",
+          "category_name": "Chewing gum",
+          "max_level": "400 mg/kg",
+          "via_group": null,
+          "listed_name": "Butylated hydroxyanisol e (BHA)",
+          "notes": [
+            "130"
+          ]
+        },
+        {
+          "table": 5,
+          "category_code": "5.4",
+          "category_name": "Decorations (e.g. for fine bakery wares), toppings (non-fruit), and sweet sauces",
+          "max_level": "200mg/kg",
+          "via_group": null,
+          "listed_name": "Butylated hydroxyanisol e (BHA)",
+          "notes": [
+            "130",
+            "15"
+          ]
+        }
+      ],
+      "notes_legend": {
+        "15": "On the fat or oil basis.",
+        "76": "For use in potatoes only.",
+        "130": "Singly or in combination: butylated hydroxyanisole (INS 320), butylated hydroxytoluene (INS 321), tertiary butylated hydroquinone (INS 319), and propyl gallate (INS 310).",
+        "133": "Any combination of butylated hydroxyanisole (INS 320), butylated hydroxytoluene (INS 321), and propyl gallate (INS 310) at 200 mg/kg, provided that single use limits are not exceeded.",
+        "141": "For use in white chocolate only.",
+        "171": "Excluding anhydrous milkfat.",
+        "180": "Singly or in combination: butylated hydroxyanisole (BHA, INS 320) and butylated hydroxytoluene (BHT, INS 321).",
+        "196": "Singly or in combination: butylated hydroxyanisole (BHA, INS 320), butylated hydroxytoluene (BHT, INS 321) and ropyl gallate (INS 310).",
+        "XS96": "Excluding products conforming to the standard for cooked cured ham.",
+        "XS97": "Excluding products conforming to the standard for cooked cured pork shoulder.",
+        "XS89": "Excluding products conforming to standard for luncheon meat.",
+        "XS98": "Excluding products conforming to the standard for cooked cured chopped meat."
+      }
+    },
+    {
+      "ins": "321",
+      "name": "Butylated hydroxytoluene (BHT)",
+      "aliases": [
+        "Butylated hydroxytoluen e (BHT)",
+        "Butylatedhydrox ytoluene (BHT)"
+      ],
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 25,
+      "group_memberships": [],
+      "gmp_provision": null,
+      "total_provisions": 25,
+      "provisions": [
+        {
+          "table": 1,
+          "category_code": "1.5.1",
+          "category_name": "Milk powder and cream powder (plain)",
+          "max_level": "200mg/kg",
+          "via_group": null,
+          "listed_name": "Butylated hydroxytoluene (BHT)",
+          "notes": [
+            "15",
+            "196"
+          ]
+        },
+        {
+          "table": 2,
+          "category_code": "2.1.1",
+          "category_name": "Butter oil, anhydrous milk fat, ghee",
+          "max_level": "75mg/kg",
+          "via_group": null,
+          "listed_name": "Butylated hydroxytoluene (BHT)",
+          "notes": [
+            "15",
+            "171",
+            "133"
+          ]
+        },
+        {
+          "table": 2,
+          "category_code": "2.1.2",
+          "category_name": "Vegetable oils and fats",
+          "max_level": "200mg/kg",
+          "via_group": null,
+          "listed_name": "Butylated hydroxytoluene (BHT)",
+          "notes": [
+            "130",
+            "15"
+          ]
+        },
+        {
+          "table": 2,
+          "category_code": "2.1.3",
+          "category_name": "Lard, tallow, fish oil, and other animal fats",
+          "max_level": "200 mg/kg",
+          "via_group": null,
+          "listed_name": "Butylated hydroxytoluene (BHT)",
+          "notes": [
+            "130",
+            "15"
+          ]
+        },
+        {
+          "table": 2,
+          "category_code": "2.2.2",
+          "category_name": "Fat spreads, dairy fat spreads and blended spreads",
+          "max_level": "200mg/kg",
+          "via_group": null,
+          "listed_name": "Butylated hydroxytoluene (BHT)",
+          "notes": [
+            "130",
+            "15"
+          ]
+        },
+        {
+          "table": 2,
+          "category_code": "2.3",
+          "category_name": "Fat emulsions mainly of type oil-in-water, including mixed and/or flavoured products based on fat emulsions",
+          "max_level": "200mg/kg",
+          "via_group": null,
+          "listed_name": "Butylated hydroxytoluene (BHT)",
+          "notes": [
+            "130",
+            "15"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.2.2.2",
+          "category_name": "Dried vegetables (including mushrooms and fungi, roots and tubers, pulses and legumes, and aloe vera), seaweeds, and nuts and seeds",
+          "max_level": "200 mg/kg",
+          "via_group": null,
+          "listed_name": "Butylated hydroxytoluene (BHT)",
+          "notes": [
+            "196",
+            "15",
+            "76"
+          ]
+        },
+        {
+          "table": 5,
+          "category_code": "5.1.3",
+          "category_name": "Cocoa and chocolate products",
+          "max_level": "200 mg/kg",
+          "via_group": null,
+          "listed_name": "Butylated hydroxytoluen e (BHT)",
+          "notes": [
+            "130",
+            "141",
+            "15"
+          ]
+        },
+        {
+          "table": 5,
+          "category_code": "5.1.4",
+          "category_name": "Imitation chocolate, chocolate substitute products",
+          "max_level": "200 mg/kg",
+          "via_group": null,
+          "listed_name": "Butylated hydroxytoluen e (BHT)",
+          "notes": [
+            "141",
+            "15",
+            "197"
+          ]
+        },
+        {
+          "table": 5,
+          "category_code": "5.2",
+          "category_name": "Confectionery including hard and soft candy, nougats, etc. other than food categories",
+          "max_level": "200mg/kg",
+          "via_group": null,
+          "listed_name": "Butylated hydroxytoluen e (BHT)",
+          "notes": [
+            "130",
+            "15"
+          ]
+        },
+        {
+          "table": 5,
+          "category_code": "5.3",
+          "category_name": "Chewing gum",
+          "max_level": "400 mg/kg",
+          "via_group": null,
+          "listed_name": "Butylated hydroxytoluen e (BHT)",
+          "notes": [
+            "130"
+          ]
+        },
+        {
+          "table": 5,
+          "category_code": "5.4",
+          "category_name": "Decorations (e.g. for fine bakery wares), toppings (non-fruit), and sweet sauces",
+          "max_level": "200mg/kg",
+          "via_group": null,
+          "listed_name": "Butylated hydroxytoluen e (BHT)",
+          "notes": [
+            "130",
+            "15"
+          ]
+        }
+      ],
+      "notes_legend": {
+        "15": "On the fat or oil basis.",
+        "76": "For use in potatoes only.",
+        "130": "Singly or in combination: butylated hydroxyanisole (INS 320), butylated hydroxytoluene (INS 321), tertiary butylated hydroquinone (INS 319), and propyl gallate (INS 310).",
+        "133": "Any combination of butylated hydroxyanisole (INS 320), butylated hydroxytoluene (INS 321), and propyl gallate (INS 310) at 200 mg/kg, provided that single use limits are not exceeded.",
+        "141": "For use in white chocolate only.",
+        "162": "For use in dehydrated products and salami-type products only.",
+        "167": "For use in dehydrated products only.",
+        "171": "Excluding anhydrous milkfat.",
+        "180": "Singly or in combination: butylated hydroxyanisole (BHA, INS 320) and butylated hydroxytoluene (BHT, INS 321).",
+        "196": "Singly or in combination: butylated hydroxyanisole (BHA, INS 320), butylated hydroxytoluene (BHT, INS 321) and ropyl gallate (INS 310).",
+        "197": "Singly or in combination: butylated hydroxytoluene (BHT, INS 321) and propyl gallate (INS 310).",
+        "340": "Except for products not conforming to the Codex standard for bouillons and consommés (CODEX STAN 117-1981) at 100 mg/kg.",
+        "XS96": "Excluding products conforming to the standard for cooked cured ham.",
+        "XS97": "Excluding products conforming to the standard for cooked cured pork shoulder.",
+        "XS89": "Excluding products conforming to standard for luncheon meat.",
+        "XS98": "Excluding products conforming to the standard for cooked cured chopped meat."
+      }
+    },
+    {
+      "ins": "322(i)",
+      "name": "Lecithins",
+      "aliases": [],
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 17,
+      "group_memberships": [],
+      "gmp_provision": "Permitted at GMP in all food categories except the 90 entries listed in the Annex to GMP Table.",
+      "total_provisions": 17,
+      "provisions": [
+        {
+          "table": 1,
+          "category_code": "1.2.2",
+          "category_name": "Renneted milk (plain)",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Lecithins",
+          "notes": []
+        },
+        {
+          "table": 1,
+          "category_code": "1.4.2",
+          "category_name": "Sterilized and UHT creams, whipping and whipped creams, and reduced fat creams(plain)",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Lecithins",
+          "notes": []
+        },
+        {
+          "table": 2,
+          "category_code": "2.1.2",
+          "category_name": "Vegetable oils and fats",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Lecithins",
+          "notes": []
+        },
+        {
+          "table": 2,
+          "category_code": "2.1.3",
+          "category_name": "Lard, tallow, fish oil, and other animal fats",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Lecithins",
+          "notes": []
+        },
+        {
+          "table": 2,
+          "category_code": "2.2.2",
+          "category_name": "Fat spreads, dairy fat spreads and blended spreads",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Lecithins",
+          "notes": []
+        },
+        {
+          "table": 5,
+          "category_code": "5.2.1",
+          "category_name": "Hard candy",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Lecithins",
+          "notes": []
+        },
+        {
+          "table": 5,
+          "category_code": "5.3",
+          "category_name": "Chewing gum",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Lecithins",
+          "notes": []
+        },
+        {
+          "table": 6,
+          "category_code": "6.4.1",
+          "category_name": "Fresh pastas and noodles and like products",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Lecithins",
+          "notes": []
+        },
+        {
+          "table": 6,
+          "category_code": "6.4.2",
+          "category_name": "Dried pastas and noodles and like products",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Lecithins",
+          "notes": [
+            "256"
+          ]
+        },
+        {
+          "table": 9,
+          "category_code": "9.2.1",
+          "category_name": "Frozen fish, fish fillets, and fish products, including molluscs, crustaceans, and echinoderms",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Lecithins",
+          "notes": [
+            "29"
+          ]
+        },
+        {
+          "table": 9,
+          "category_code": "9.2.2",
+          "category_name": "Frozen battered fish, fish fillets and fish products, including molluscs, crustaceans, and echinoderms",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Lecithins",
+          "notes": [
+            "63"
+          ]
+        },
+        {
+          "table": 9,
+          "category_code": "9.2.5",
+          "category_name": "Smoked, dried, fermented, and/or salted fish and fish products, including molluscs, crustaceans, and echinoderms",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Lecithins",
+          "notes": [
+            "300"
+          ]
+        }
+      ],
+      "notes_legend": {
+        "29": "For non-standardized food only.",
+        "63": "For non-standardized food and breaded or batter coatings in food conforming to the standard for quick frozen fish sticks (fish fingers), fish portions and fish fillets – breaded or in batter",
+        "160": "For use in ready-to-drink products and pre-mixes for ready-to-drink products only.",
+        "256": "For use in noodles, gluten-free pasta and pasta intended for hypoproteic diets only.",
+        "258": "Excluding maple syrup.",
+        "300": "For use in salted squid only."
+      }
+    },
+    {
+      "ins": "330",
+      "name": "Citric acid",
+      "aliases": [],
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 28,
+      "group_memberships": [],
+      "gmp_provision": "Permitted at GMP in all food categories except the 90 entries listed in the Annex to GMP Table.",
+      "total_provisions": 28,
+      "provisions": [
+        {
+          "table": 1,
+          "category_code": "1.2.1.2",
+          "category_name": "Fermented milks (plain), heat-treated after fermentation",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Citric acid",
+          "notes": []
+        },
+        {
+          "table": 1,
+          "category_code": "1.4.2",
+          "category_name": "Sterilized and UHT creams, whipping and whipped creams, and reduced fat creams(plain)",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Citric acid",
+          "notes": []
+        },
+        {
+          "table": 1,
+          "category_code": "1.6.6",
+          "category_name": "Whey protein cheese",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Citric acid",
+          "notes": []
+        },
+        {
+          "table": 2,
+          "category_code": "2.1.1",
+          "category_name": "Butter oil, anhydrous milk fat, ghee",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Citric acid",
+          "notes": [
+            "171"
+          ]
+        },
+        {
+          "table": 2,
+          "category_code": "2.1.2",
+          "category_name": "Vegetable oils and fats",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Citric acid",
+          "notes": [
+            "15",
+            "277"
+          ]
+        },
+        {
+          "table": 2,
+          "category_code": "2.1.3",
+          "category_name": "Lard, tallow, fish oil, and other animal fats",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Citric acid",
+          "notes": []
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.1.3",
+          "category_name": "Peeled or cut, minimally processed fruit",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Citric acid",
+          "notes": []
+        },
+        {
+          "table": 4,
+          "category_code": "4.2.1.3",
+          "category_name": "Peeled, cut or shredded minimally processed vegetables [(including mushrooms and fungi, roots and tubers, fresh pulses and legumes, and aloe vera) sea weeds, nuts and seeds Amendment for substitution of highlighted provision processed and packaged vegetables] [This amendment shall come into force on 1st May, 2025]",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Citric acid",
+          "notes": []
+        },
+        {
+          "table": 4,
+          "category_code": "4.2.2",
+          "category_name": "Processed vegetables (including mushrooms and fungi, roots and tubers, pulses and legumes, and aloe vera), seaweeds, and nuts and seeds",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Citric acid",
+          "notes": [
+            "242",
+            "262",
+            "264",
+            "265"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.2.2.1",
+          "category_name": "Frozen vegetables (including mushrooms and fungi, roots and tubers, pulses and legumes, and aloe vera), seaweeds and nuts and seeds",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Citric acid",
+          "notes": [
+            "242",
+            "262",
+            "264",
+            "265"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.2.2.7",
+          "category_name": "Fermented vegetable (including mushrooms and fungi, roots and tubers, pulses and legumes, and aloe vera) and seaweed products, excluding fermented soybean products of food categories",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Citric acid",
+          "notes": []
+        },
+        {
+          "table": 6,
+          "category_code": "6.4.1",
+          "category_name": "Fresh pastas and noodles and like products",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Citric acid",
+          "notes": []
+        }
+      ],
+      "notes_legend": {
+        "15": "On the fat or oil basis.",
+        "61": "For use in minced fish only.",
+        "127": "On the served to the consumer basis.",
+        "160": "For use in ready-to-drink products and pre-mixes for ready-to-drink products only.",
+        "171": "Excluding anhydrous milkfat.",
+        "242": "For use as an antioxidant only.",
+        "256": "For use in noodles, gluten-free pasta and pasta intended for hypoproteic diets only.",
+        "257": "For use in shrimps and prawns only.",
+        "262": "For use in edible fungi and fungus products only.",
+        "264": "Except for use in sterilized fungi at 5,000 mg/kg: citric acid (INS 330) and lactic acid (INS 270),singly or in combination.",
+        "265": "For use in quick frozen French fried potatoes only, as a sequestrant.",
+        "277": "Excluding virgin and cold pressed oils and products conforming to the standard for olive oils and olive pomace oils."
+      }
+    },
+    {
+      "ins": "415",
+      "name": "Xanthan gum",
+      "aliases": [],
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 14,
+      "group_memberships": [],
+      "gmp_provision": "Permitted at GMP in all food categories except the 90 entries listed in the Annex to GMP Table.",
+      "total_provisions": 14,
+      "provisions": [
+        {
+          "table": 1,
+          "category_code": "1.2.1.2",
+          "category_name": "Fermented milks (plain), heat-treated after fermentation",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Xanthan gum",
+          "notes": [
+            "234"
+          ]
+        },
+        {
+          "table": 1,
+          "category_code": "1.4.2",
+          "category_name": "Sterilized and UHT creams, whipping and whipped creams, and reduced fat creams(plain)",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Xanthan gum",
+          "notes": []
+        },
+        {
+          "table": 6,
+          "category_code": "6.4.1",
+          "category_name": "Fresh pastas and noodles and like products",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Xanthan gum",
+          "notes": [
+            "211"
+          ]
+        },
+        {
+          "table": 6,
+          "category_code": "6.4.2",
+          "category_name": "Dried pastas and noodles and like products",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Xanthan gum",
+          "notes": [
+            "256"
+          ]
+        },
+        {
+          "table": 9,
+          "category_code": "9.2.1",
+          "category_name": "Frozen fish, fish fillets, and fish products, including molluscs, crustaceans, and echinoderms",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Xanthan gum",
+          "notes": [
+            "37"
+          ]
+        },
+        {
+          "table": 9,
+          "category_code": "9.2.2",
+          "category_name": "Frozen battered fish, fish fillets and fish products, including molluscs, crustaceans, and echinoderms",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Xanthan gum",
+          "notes": [
+            "177"
+          ]
+        },
+        {
+          "table": 9,
+          "category_code": "9.2.3",
+          "category_name": "Frozen minced and creamed fish products, including molluscs, crustaceans, and echinoderms",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Xanthan gum",
+          "notes": []
+        },
+        {
+          "table": 9,
+          "category_code": "9.2.4.1",
+          "category_name": "Cooked fish and fish products",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Xanthan gum",
+          "notes": [
+            "241",
+            "327"
+          ]
+        },
+        {
+          "table": 9,
+          "category_code": "9.2.4.3",
+          "category_name": "Fried fish and fish products, including molluscs, crustaceans, and Echinoderms",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Xanthan gum",
+          "notes": []
+        },
+        {
+          "table": 9,
+          "category_code": "9.2.5",
+          "category_name": "Smoked, dried, fermented, and/or salted fish and fish products, including molluscs, crustaceans, and echinoderms",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Xanthan gum",
+          "notes": [
+            "300"
+          ]
+        },
+        {
+          "table": 10,
+          "category_code": "10.2.1",
+          "category_name": "Liquid egg products",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Xanthan gum",
+          "notes": []
+        },
+        {
+          "table": 10,
+          "category_code": "10.2.2",
+          "category_name": "Frozen egg products",
+          "max_level": "GMP",
+          "via_group": null,
+          "listed_name": "Xanthan gum",
+          "notes": []
+        }
+      ],
+      "notes_legend": {
+        "37": "For non-standardized food and food conforming to the standard for quick frozen blocks of fish fillets, minced fish flesh and mixtures of fillets and minced fish flesh.",
+        "160": "For use in ready-to-drink products and pre-mixes for ready-to-drink products only.",
+        "177": "For non-standardized food and minced fish flesh and breaded or batter coatings conforming to the standard for quick frozen fish sticks (fish fingers), fish portions and fish fillets –breaded or in batter .",
+        "211": "For use in noodles only.",
+        "234": "For use as a stabilizer or thickener only.",
+        "241": "For use in surimi products only.",
+        "256": "For use in noodles, gluten-free pasta and pasta intended for hypoproteic diets only.",
+        "258": "Excluding maple syrup.",
+        "300": "For use in salted squid only.",
+        "327": "For use in fish products cooked in soy sauce."
+      }
+    },
+    {
+      "ins": "950",
+      "name": "Acesulfame potassium",
+      "aliases": [
+        "Acesulfame",
+        "Acesulfame Potassium",
+        "Acesulfame K"
+      ],
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 56,
+      "group_memberships": [],
+      "gmp_provision": null,
+      "total_provisions": 56,
+      "provisions": [
+        {
+          "table": 1,
+          "category_code": "1.1.2",
+          "category_name": "Dairy-based drinks, flavoured and/or fermented",
+          "max_level": "350 mg/kg",
+          "via_group": null,
+          "listed_name": "Acesulfame potassium",
+          "notes": [
+            "188"
+          ]
+        },
+        {
+          "table": 1,
+          "category_code": "1.3.2.1",
+          "category_name": "Non - dairy based beverage whitener",
+          "max_level": "2,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Acesulfame potassium",
+          "notes": [
+            "188"
+          ]
+        },
+        {
+          "table": 1,
+          "category_code": "1.4.4",
+          "category_name": "Cream analogues",
+          "max_level": "1,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Acesulfame potassium",
+          "notes": [
+            "188"
+          ]
+        },
+        {
+          "table": 1,
+          "category_code": "1.5.2",
+          "category_name": "Milk and cream powder analogues",
+          "max_level": "1,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Acesulfame potassium",
+          "notes": [
+            "188"
+          ]
+        },
+        {
+          "table": 1,
+          "category_code": "1.6.5",
+          "category_name": "Cheese analogues",
+          "max_level": "350 mg/kg",
+          "via_group": null,
+          "listed_name": "Acesulfame potassium",
+          "notes": [
+            "188"
+          ]
+        },
+        {
+          "table": 1,
+          "category_code": "1.7",
+          "category_name": "Dairy-based desserts",
+          "max_level": "350 mg/kg",
+          "via_group": null,
+          "listed_name": "Acesulfame potassium",
+          "notes": [
+            "188"
+          ]
+        },
+        {
+          "table": 2,
+          "category_code": "2.3",
+          "category_name": "Fat emulsions mainly of type oil-in-water, including mixed and/or flavoured products based on fat emulsions",
+          "max_level": "1,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Acesulfame potassium",
+          "notes": [
+            "188"
+          ]
+        },
+        {
+          "table": 2,
+          "category_code": "2.4",
+          "category_name": "Fat-based desserts excluding dairy-based dessert products of food category 1.7",
+          "max_level": "350 mg/kg",
+          "via_group": null,
+          "listed_name": "Acesulfame potassium",
+          "notes": [
+            "188"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.4",
+          "category_name": "Canned or bottled (pasteurized) fruit",
+          "max_level": "350 mg/kg",
+          "via_group": null,
+          "listed_name": "Acesulfame potassium",
+          "notes": [
+            "188"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.5",
+          "category_name": "Jams, jellies, marmalades, fruit bar/toffee and fruit cheese",
+          "max_level": "1,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Acesulfame potassium",
+          "notes": [
+            "188"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.6",
+          "category_name": "Fruit-based spreads (e.g. chutney) excluding products of food-category 4.1.2.5",
+          "max_level": "500 mg/kg",
+          "via_group": null,
+          "listed_name": "Acesulfame potassium",
+          "notes": [
+            "188"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.7",
+          "category_name": "Candied fruit",
+          "max_level": "500 mg/kg",
+          "via_group": null,
+          "listed_name": "Acesulfame potassium",
+          "notes": [
+            "188"
+          ]
+        }
+      ],
+      "notes_legend": {
+        "97": "On the final cocoa and chocolate product basis.",
+        "127": "On the served to the consumer basis.",
+        "144": "For use in sweet and sour products only.",
+        "157": "Except for use in microsweets and breath freshening mints at 2,000 mg/kg.",
+        "159": "For use in pancake syrup and maple syrup only.",
+        "160": "For use in ready-to-drink products and pre-mixes for ready-to-drink products only.",
+        "165": "For use in products for special nutritional use only.",
+        "188": "If used in combination with aspartame-acesulfame salt (INS 962), the combined maximum use level, expressed as acesulfame potassium, should not exceed this level."
+      }
+    },
+    {
+      "ins": "951",
+      "name": "Aspartame",
+      "aliases": [],
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 58,
+      "group_memberships": [],
+      "gmp_provision": null,
+      "total_provisions": 58,
+      "provisions": [
+        {
+          "table": 1,
+          "category_code": "1.1.2",
+          "category_name": "Dairy-based drinks, flavoured and/or fermented",
+          "max_level": "600 mg/kg",
+          "via_group": null,
+          "listed_name": "Aspartame",
+          "notes": [
+            "191"
+          ]
+        },
+        {
+          "table": 1,
+          "category_code": "1.3.2.1",
+          "category_name": "Non - dairy based beverage whitener",
+          "max_level": "6,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Aspartame",
+          "notes": [
+            "191"
+          ]
+        },
+        {
+          "table": 1,
+          "category_code": "1.4.4",
+          "category_name": "Cream analogues",
+          "max_level": "1,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Aspartame",
+          "notes": [
+            "191"
+          ]
+        },
+        {
+          "table": 1,
+          "category_code": "1.5.2",
+          "category_name": "Milk and cream powder analogues",
+          "max_level": "2,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Aspartame",
+          "notes": [
+            "191"
+          ]
+        },
+        {
+          "table": 1,
+          "category_code": "1.6.1",
+          "category_name": "Unripened cheese",
+          "max_level": "1,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Aspartame",
+          "notes": [
+            "191"
+          ]
+        },
+        {
+          "table": 1,
+          "category_code": "1.6.5",
+          "category_name": "Cheese analogues",
+          "max_level": "1,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Aspartame",
+          "notes": [
+            "191"
+          ]
+        },
+        {
+          "table": 1,
+          "category_code": "1.7",
+          "category_name": "Dairy-based desserts",
+          "max_level": "1,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Aspartame",
+          "notes": [
+            "191"
+          ]
+        },
+        {
+          "table": 2,
+          "category_code": "2.3",
+          "category_name": "Fat emulsions mainly of type oil-in-water, including mixed and/or flavoured products based on fat emulsions",
+          "max_level": "1,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Aspartame",
+          "notes": [
+            "191"
+          ]
+        },
+        {
+          "table": 2,
+          "category_code": "2.4",
+          "category_name": "Fat-based desserts excluding dairy-based dessert products of food category 1.7",
+          "max_level": "1,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Aspartame",
+          "notes": [
+            "191"
+          ]
+        },
+        {
+          "table": 2,
+          "category_code": "2.4.1",
+          "category_name": "Coco based spreads, including fillings",
+          "max_level": "3,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Aspartame",
+          "notes": [
+            "191"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.1",
+          "category_name": "Frozen fruit",
+          "max_level": "300 mg/kg",
+          "via_group": null,
+          "listed_name": "Aspartame",
+          "notes": [
+            "144",
+            "191"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.4",
+          "category_name": "Canned or bottled (pasteurized) fruit",
+          "max_level": "1,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Aspartame",
+          "notes": [
+            "191"
+          ]
+        }
+      ],
+      "notes_legend": {
+        "127": "On the served to the consumer basis.",
+        "144": "For use in sweet and sour products only.",
+        "148": "Except for use in microsweets and breath freshening mints at 10,000 mg/kg.",
+        "159": "For use in pancake syrup and maple syrup only.",
+        "160": "For use in ready-to-drink products and pre-mixes for ready-to-drink products only.",
+        "165": "For use in products for special nutritional use only.",
+        "191": "If used in combination with aspartame-acesulfame salt (INS 962), the combined maximum use level, expressed as aspartame, should not exceed this level."
+      }
+    },
+    {
+      "ins": "955",
+      "name": "Sucralose (Trichlorogalactos ucrose)",
+      "aliases": [
+        "Sucralose",
+        "Sucralose (Trichlorogalac to sucrose)",
+        "Sucralose (Trichlorogalac tosucrose)",
+        "Sucralose (trichlorogalact osucrose)",
+        "Sucralose (trichlorogalact",
+        "Sucralose (Trichlorogala ctosucrose)",
+        "Sucralose (trichlorogalactos ucrose)",
+        "Sucralose (Trichlorogalacto sucrose)",
+        "Sucralose (Trichlorogalact osucrose)"
+      ],
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 58,
+      "group_memberships": [],
+      "gmp_provision": null,
+      "total_provisions": 58,
+      "provisions": [
+        {
+          "table": 1,
+          "category_code": "1.1.2",
+          "category_name": "Dairy-based drinks, flavoured and/or fermented",
+          "max_level": "300 mg/kg",
+          "via_group": null,
+          "listed_name": "Sucralose (Trichlorogalactos ucrose)",
+          "notes": []
+        },
+        {
+          "table": 1,
+          "category_code": "1.3.2.1",
+          "category_name": "Non - dairy based beverage whitener",
+          "max_level": "580 mg/kg",
+          "via_group": null,
+          "listed_name": "Sucralose (Trichlorogalactos ucrose)",
+          "notes": []
+        },
+        {
+          "table": 1,
+          "category_code": "1.4.4",
+          "category_name": "Cream analogues",
+          "max_level": "580 mg/kg",
+          "via_group": null,
+          "listed_name": "Sucralose (Trichlorogalactos ucrose)",
+          "notes": []
+        },
+        {
+          "table": 1,
+          "category_code": "1.6.5",
+          "category_name": "Cheese analogues",
+          "max_level": "500 mg/kg",
+          "via_group": null,
+          "listed_name": "Sucralose (Trichlorogalactos ucrose)",
+          "notes": []
+        },
+        {
+          "table": 1,
+          "category_code": "1.7",
+          "category_name": "Dairy-based desserts",
+          "max_level": "400 mg/kg",
+          "via_group": null,
+          "listed_name": "Sucralose (Trichlorogalactos ucrose)",
+          "notes": []
+        },
+        {
+          "table": 2,
+          "category_code": "2.4",
+          "category_name": "Fat-based desserts excluding dairy-based dessert products of food category 1.7",
+          "max_level": "400 mg/kg",
+          "via_group": null,
+          "listed_name": "Sucralose",
+          "notes": []
+        },
+        {
+          "table": 2,
+          "category_code": "2.4.1",
+          "category_name": "Coco based spreads, including fillings",
+          "max_level": "400 mg/kg",
+          "via_group": null,
+          "listed_name": "Sucralose (Trichlorogalac to sucrose)",
+          "notes": [
+            "169"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.1",
+          "category_name": "Frozen fruit",
+          "max_level": "180 mg/kg",
+          "via_group": null,
+          "listed_name": "Sucralose (Trichlorogalac tosucrose)",
+          "notes": [
+            "144"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.4",
+          "category_name": "Canned or bottled (pasteurized) fruit",
+          "max_level": "400 mg/kg",
+          "via_group": null,
+          "listed_name": "Sucralose (Trichlorogalac tosucrose)",
+          "notes": []
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.5",
+          "category_name": "Jams, jellies, marmalades, fruit bar/toffee and fruit cheese",
+          "max_level": "400 mg/kg",
+          "via_group": null,
+          "listed_name": "Sucralose (Trichlorogalac tosucrose)",
+          "notes": []
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.6",
+          "category_name": "Fruit-based spreads (e.g. chutney) excluding products of food-category 4.1.2.5",
+          "max_level": "400 mg/kg",
+          "via_group": null,
+          "listed_name": "Sucralose (Trichlorogalac tosucrose)",
+          "notes": []
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.8",
+          "category_name": "Fruit preparations, including pulp, purees, fruit toppings and coconut milk",
+          "max_level": "400 mg/kg",
+          "via_group": null,
+          "listed_name": "Sucralose (Trichlorogalac tosucrose)",
+          "notes": []
+        }
+      ],
+      "notes_legend": {
+        "72": "On the ready-to-eat basis.",
+        "97": "On the final cocoa and chocolate product basis.",
+        "127": "On the served to the consumer basis.",
+        "141": "For use in white chocolate only.",
+        "144": "For use in sweet and sour products only.",
+        "159": "For use in pancake syrup and maple syrup only.",
+        "160": "For use in ready-to-drink products and pre-mixes for ready-to-drink products only.",
+        "164": "Except for use in microsweets and breath freshening mints at 30,000 mg/kg.",
+        "165": "For use in products for special nutritional use only.",
+        "169": "For use in fat-based sandwich spreads only."
+      }
+    },
+    {
+      "ins": "960",
+      "name": "Steviol glycosides",
+      "aliases": [
+        "Steviol glycoside",
+        "Steviol"
+      ],
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 33,
+      "group_memberships": [],
+      "gmp_provision": null,
+      "total_provisions": 33,
+      "provisions": [
+        {
+          "table": 1,
+          "category_code": "1.1.2",
+          "category_name": "Dairy-based drinks, flavoured and/or fermented",
+          "max_level": "200 mg/kg",
+          "via_group": null,
+          "listed_name": "Steviol glycosides",
+          "notes": [
+            "26",
+            "201"
+          ]
+        },
+        {
+          "table": 1,
+          "category_code": "1.5.2",
+          "category_name": "Milk and cream powder analogues",
+          "max_level": "330 mg/kg",
+          "via_group": null,
+          "listed_name": "Steviol glycosides",
+          "notes": [
+            "26",
+            "201"
+          ]
+        },
+        {
+          "table": 1,
+          "category_code": "1.7",
+          "category_name": "Dairy-based desserts",
+          "max_level": "330 mg/kg",
+          "via_group": null,
+          "listed_name": "Steviol glycosides",
+          "notes": [
+            "26"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.4",
+          "category_name": "Canned or bottled (pasteurized) fruit",
+          "max_level": "100 mg/kg",
+          "via_group": null,
+          "listed_name": "Steviol glycosides",
+          "notes": [
+            "26"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.5",
+          "category_name": "Jams, jellies, marmalades, fruit bar/toffee and fruit cheese",
+          "max_level": "360 mg/kg",
+          "via_group": null,
+          "listed_name": "Steviol glycosides",
+          "notes": [
+            "26"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.6",
+          "category_name": "Fruit-based spreads (e.g. chutney) excluding products of food-category 4.1.2.5",
+          "max_level": "330 mg/kg",
+          "via_group": null,
+          "listed_name": "Steviol glycosides",
+          "notes": [
+            "26"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.8",
+          "category_name": "Fruit preparations, including pulp, purees, fruit toppings and coconut milk",
+          "max_level": "330 mg/kg",
+          "via_group": null,
+          "listed_name": "Steviol glycosides",
+          "notes": [
+            "26"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.9",
+          "category_name": "Fruit-based desserts, including fruit-flavoured water-based desserts",
+          "max_level": "350 mg/kg",
+          "via_group": null,
+          "listed_name": "Steviol glycoside",
+          "notes": [
+            "26"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.10",
+          "category_name": "Fermented fruit products",
+          "max_level": "115 mg/kg",
+          "via_group": null,
+          "listed_name": "Steviol glycosides",
+          "notes": [
+            "26"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.1.2.11",
+          "category_name": "Fruit fillings for pastries",
+          "max_level": "330 mg/kg",
+          "via_group": null,
+          "listed_name": "Steviol glycoside",
+          "notes": [
+            "26"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.2.2.4",
+          "category_name": "Canned or bottled (pasteurized) or retort pouch vegetables (including mushrooms and fungi, roots and tubers, pulses and legumes, and aloevera), and seaweeds",
+          "max_level": "70 mg/kg",
+          "via_group": null,
+          "listed_name": "Steviol glycosides",
+          "notes": [
+            "26"
+          ]
+        },
+        {
+          "table": 4,
+          "category_code": "4.2.2.5",
+          "category_name": "and",
+          "max_level": "330 mg/kg",
+          "via_group": null,
+          "listed_name": "Steviol glycosides",
+          "notes": [
+            "26"
+          ]
+        }
+      ],
+      "notes_legend": {
+        "26": "As steviol equivalents.",
+        "160": "For use in ready-to-drink products and pre-mixes for ready-to-drink products only.",
+        "199": "Except for use in microsweets and breath freshening mints at 6,000 mg/kg as steviol equivalents.",
+        "201": "For use in flavoured products only."
+      }
+    },
+    {
+      "ins": "150c",
+      "name": "Caramel III - ammonia caramel",
+      "aliases": [
+        "Caramel III -",
+        "Caramel III - Ammonia",
+        "Caramel III",
+        "Caramel III - Ammonia carmel",
+        "Caramel III Ammonia process",
+        "Caramel III – ammonia caramel"
+      ],
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 71,
+      "group_memberships": [],
+      "gmp_provision": null,
+      "total_provisions": 71,
+      "provisions": [
+        {
+          "table": 1,
+          "category_code": "1.1.2",
+          "category_name": "Dairy-based drinks, flavoured and/or fermented",
+          "max_level": "2,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Caramel III - ammonia caramel",
+          "notes": [
+            "52"
+          ]
+        },
+        {
+          "table": 1,
+          "category_code": "1.3.2.1",
+          "category_name": "Non - dairy based beverage whitener",
+          "max_level": "1,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Caramel III - ammonia caramel",
+          "notes": []
+        },
+        {
+          "table": 1,
+          "category_code": "1.4.4",
+          "category_name": "Cream analogues",
+          "max_level": "5,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Caramel III - ammonia caramel",
+          "notes": []
+        },
+        {
+          "table": 1,
+          "category_code": "1.5.2",
+          "category_name": "Milk and cream powder analogues",
+          "max_level": "5,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Caramel III - ammonia caramel",
+          "notes": []
+        },
+        {
+          "table": 1,
+          "category_code": "1.6.1",
+          "category_name": "Unripened cheese",
+          "max_level": "15,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Caramel III - ammonia caramel",
+          "notes": [
+            "201"
+          ]
+        },
+        {
+          "table": 1,
+          "category_code": "1.6.2.2",
+          "category_name": "Rind of ripened cheese",
+          "max_level": "50,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Caramel III - ammonia caramel",
+          "notes": []
+        },
+        {
+          "table": 1,
+          "category_code": "1.6.4.2",
+          "category_name": "Flavoured processed cheese, including containing fruit, vegetables, meat etc.",
+          "max_level": "50,000",
+          "via_group": null,
+          "listed_name": "Caramel III -",
+          "notes": []
+        },
+        {
+          "table": 1,
+          "category_code": "1.6.5",
+          "category_name": "Cheese analogues",
+          "max_level": "50,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Caramel III - ammonia caramel",
+          "notes": []
+        },
+        {
+          "table": 1,
+          "category_code": "1.7",
+          "category_name": "Dairy-based desserts",
+          "max_level": "2,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Caramel III - ammonia caramel",
+          "notes": []
+        },
+        {
+          "table": 2,
+          "category_code": "2.2.2",
+          "category_name": "Fat spreads, dairy fat spreads and blended spreads",
+          "max_level": "500 mg/kg",
+          "via_group": null,
+          "listed_name": "Caramel III - Ammonia",
+          "notes": []
+        },
+        {
+          "table": 2,
+          "category_code": "2.3",
+          "category_name": "Fat emulsions mainly of type oil-in-water, including mixed and/or flavoured products based on fat emulsions",
+          "max_level": "20,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Caramel III - ammonia caramel",
+          "notes": []
+        },
+        {
+          "table": 2,
+          "category_code": "2.4",
+          "category_name": "Fat-based desserts excluding dairy-based dessert products of food category 1.7",
+          "max_level": "20,000 mg/kg",
+          "via_group": null,
+          "listed_name": "Caramel III - ammonia caramel",
+          "notes": []
+        }
+      ],
+      "notes_legend": {
+        "3": "For use in surface treatment only.",
+        "4": "For use in decoration, stamping, marking or branding the product only.",
+        "7": "For use in coffee substitutes only.",
+        "9": "Except for use in ready-to-drink coffee products at 10,000 mg/kg.",
+        "16": "For use in glaze, coatings or decorations for fruit, vegetables, meat or fish only.",
+        "50": "For use in fish roe only.",
+        "52": "Excluding chocolate milk.",
+        "95": "For use in surimi and fish roe products only.",
+        "100": "For use in crystalline products and sugar toppings only.",
+        "153": "For use in instant noodles only.",
+        "160": "For use in ready-to-drink products and pre-mixes for ready-to-drink products only.",
+        "173": "Excluding instant noodles containing vegetables and eggs.",
+        "189": "Excluding rolled oats.",
+        "201": "For use in flavoured products only.",
+        "207": "Except for use in soybean sauce intended for further processing at 50,000 mg/kg.",
+        "XS97": "Excluding products conforming to the standard for cooked cured pork shoulder.",
+        "XS96": "Excluding products conforming to the standard for cooked cured ham.",
+        "XS89": "Excluding products conforming to standard for luncheon meat.",
+        "XS98": "Excluding products conforming to the standard for cooked cured chopped meat."
+      }
+    }
+  ],
+  "sample_category_lookup": {
+    "category": {
+      "code": "1.1.2",
+      "name": "Dairy-based drinks, flavoured and/or fermented",
+      "level": 3,
+      "table_number": 1,
+      "description": "Includes all ready-to-drink flavoured and aromatised milk-based fluid beverages and their mixes, excluding mixes for cocoa (cocoa-sugar mixtures, category 5.1.1) such as hot chocolate, chocolate malt drinks, strawberry-flavoured yoghurt drink, whey based drinks, lactic acid bacteria drinks, and lassi (liquid obtained by whipping curd from the lactic acid fermentation of milk, and mixing with sugar or synthetic sweetener) Includes all plain products based on skim, part-skim, low-fat and whole milk. Flavoured products are included in 1.1.2 (beverages) and 1.7 (desserts)."
+    },
+    "no_additives_permitted": false,
+    "special_standard_reference": false,
+    "special_standard_notice": null,
+    "gmp_table_applies": true,
+    "excluded_by_annex_to_gmp": false,
+    "gmp_exclusion_entry": null,
+    "gmp_additives_count": 184,
+    "direct_count": 35,
+    "direct_provisions": [
+      {
+        "id": 4,
+        "additive_name": "Acesulfame potassium",
+        "ins": "950",
+        "ins_list": [
+          "950"
+        ],
+        "is_group": false,
+        "group_name": null,
+        "max_level": "350 mg/kg",
+        "notes": [
+          "188"
+        ],
+        "no_additives_permitted": false,
+        "special_standard_reference": false
+      },
+      {
+        "id": 5,
+        "additive_name": "Allura red AC",
+        "ins": "129",
+        "ins_list": [
+          "129"
+        ],
+        "is_group": false,
+        "group_name": null,
+        "max_level": "100 mg/kg",
+        "notes": [
+          "52"
+        ],
+        "no_additives_permitted": false,
+        "special_standard_reference": false
+      },
+      {
+        "id": 6,
+        "additive_name": "Aspartame",
+        "ins": "951",
+        "ins_list": [
+          "951"
+        ],
+        "is_group": false,
+        "group_name": null,
+        "max_level": "600 mg/kg",
+        "notes": [
+          "191"
+        ],
+        "no_additives_permitted": false,
+        "special_standard_reference": false
+      },
+      {
+        "id": 7,
+        "additive_name": "Aspartame- Acesulfame salt",
+        "ins": "962",
+        "ins_list": [
+          "962"
+        ],
+        "is_group": false,
+        "group_name": null,
+        "max_level": "350 mg/kg",
+        "notes": [
+          "113"
+        ],
+        "no_additives_permitted": false,
+        "special_standard_reference": false
+      },
+      {
+        "id": 8,
+        "additive_name": "Brilliant blue FCF",
+        "ins": "133",
+        "ins_list": [
+          "133"
+        ],
+        "is_group": false,
+        "group_name": null,
+        "max_level": "100 mg/kg",
+        "notes": [
+          "52"
+        ],
+        "no_additives_permitted": false,
+        "special_standard_reference": false
+      },
+      {
+        "id": 9,
+        "additive_name": "CAROTENOIDS",
+        "ins": null,
+        "ins_list": [
+          "160a(i)",
+          "160a(iii)",
+          "160e",
+          "160f"
+        ],
+        "is_group": true,
+        "group_name": "CAROTENOIDS",
+        "group_members": [
+          {
+            "ins": "160a(i)",
+            "name": "beta-Carotenes (synthetic)"
+          },
+          {
+            "ins": "160a(iii)",
+            "name": "beta-Carotenes (Blakeslea trispora)"
+          },
+          {
+            "ins": "160e",
+            "name": "beta-apo-8’-Carotenal"
+          },
+          {
+            "ins": "160f",
+            "name": "beta-apo-8’-Carotenoic acid, ethyl ester"
+          }
+        ],
+        "max_level": "150 mg/kg",
+        "notes": [
+          "52"
+        ],
+        "no_additives_permitted": false,
+        "special_standard_reference": false
+      },
+      {
+        "id": 10,
+        "additive_name": "Curcumin",
+        "ins": "100",
+        "ins_list": [
+          "100"
+        ],
+        "is_group": false,
+        "group_name": null,
+        "max_level": "100 mg/kg",
+        "notes": [],
+        "no_additives_permitted": false,
+        "special_standard_reference": false
+      },
+      {
+        "id": 11,
+        "additive_name": "Canthaxanthin",
+        "ins": "161g",
+        "ins_list": [
+          "161g"
+        ],
+        "is_group": false,
+        "group_name": null,
+        "max_level": "15 mg/kg",
+        "notes": [
+          "52",
+          "170"
+        ],
+        "no_additives_permitted": false,
+        "special_standard_reference": false
+      },
+      {
+        "id": 12,
+        "additive_name": "Caramel color (plain)",
+        "ins": "150a",
+        "ins_list": [
+          "150a"
+        ],
+        "is_group": false,
+        "group_name": null,
+        "max_level": "GMP",
+        "notes": [],
+        "no_additives_permitted": false,
+        "special_standard_reference": false
+      },
+      {
+        "id": 13,
+        "additive_name": "Caramel III - ammonia caramel",
+        "ins": "150c",
+        "ins_list": [
+          "150c"
+        ],
+        "is_group": false,
+        "group_name": null,
+        "max_level": "2,000 mg/kg",
+        "notes": [
+          "52"
+        ],
+        "no_additives_permitted": false,
+        "special_standard_reference": false
+      },
+      {
+        "id": 14,
+        "additive_name": "Caramel IV - sulfite ammonia caramel",
+        "ins": "150d",
+        "ins_list": [
+          "150d"
+        ],
+        "is_group": false,
+        "group_name": null,
+        "max_level": "2,000 mg/kg",
+        "notes": [
+          "52"
+        ],
+        "no_additives_permitted": false,
+        "special_standard_reference": false
+      },
+      {
+        "id": 15,
+        "additive_name": "Annatto",
+        "ins": "160b(i), 160b(ii)",
+        "ins_list": [
+          "160b(i)",
+          "160b(ii)"
+        ],
+        "is_group": false,
+        "group_name": null,
+        "max_level": "100 mg/kg",
+        "notes": [],
+        "no_additives_permitted": false,
+        "special_standard_reference": false
+      },
+      {
+        "id": 16,
+        "additive_name": "beta-Carotenes, vegetable",
+        "ins": "160a(ii)",
+        "ins_list": [
+          "160a(ii)"
+        ],
+        "is_group": false,
+        "group_name": null,
+        "max_level": "1,000 mg/kg",
+        "notes": [
+          "52"
+        ],
+        "no_additives_permitted": false,
+        "special_standard_reference": false
+      },
+      {
+        "id": 17,
+        "additive_name": "CHLOROPHYLLS AND CHLOROPHYLLINS, COPPER COMPLEXES",
+        "ins": null,
+        "ins_list": [
+          "141(i)",
+          "141(ii)"
+        ],
+        "is_group": true,
+        "group_name": "CHLOROPHYLLS AND CHLOROPHYLLINS, COPPER COMPLEXES",
+        "group_members": [
+          {
+            "ins": "141(i)",
+            "name": "Chlorophylls, copper complexes"
+          },
+          {
+            "ins": "141(ii)",
+            "name": "Chlorophyllin copper complexes, sodium and potassium salts"
+          }
+        ],
+        "max_level": "50 mg/kg",
+        "notes": [
+          "190",
+          "52"
+        ],
+        "no_additives_permitted": false,
+        "special_standard_reference": false
+      },
+      {
+        "id": 18,
+        "additive_name": "Diacetyltartaric and fatty acid esters of glycerol",
+        "ins": "472e",
+        "ins_list": [
+          "472e"
+        ],
+        "is_group": false,
+        "group_name": null,
+        "max_level": "5,000 mg/kg",
+        "notes": [],
+        "no_additives_permitted": false,
+        "special_standard_reference": false
+      }
+    ],
+    "inherited_count": 0,
+    "inherited_provisions": [],
+    "notes_legend": {
+      "52": "Excluding chocolate milk.",
+      "113": "As acesulfame potassium equivalents (the reported maximum level can be converted to an aspartame-acesulfame salt basis by dividing by 0.44). Combined use of aspartame-acesulfame salt with individual acesulfame potassium or aspartame should not exceed the individual maximum levels for acesulfame potassium or aspartame (the reported maximum level can be converted to aspartame equivalents by dividing by 0.68).",
+      "170": "Excluding products conforming to the standard for fermented milks.",
+      "188": "If used in combination with aspartame-acesulfame salt (INS 962), the combined maximum use level, expressed as acesulfame potassium, should not exceed this level.",
+      "190": "Except for use in fermented milk drinks at 500 mg/kg.",
+      "191": "If used in combination with aspartame-acesulfame salt (INS 962), the combined maximum use level, expressed as aspartame, should not exceed this level."
+    }
+  }
+}

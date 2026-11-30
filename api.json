@@ -1,0 +1,63 @@
+{
+  "manifest_version": 1,
+  "slug": "india-fssai-additives",
+  "name": "India FSSAI Additives API",
+  "one_liner": "Free, keyless REST API for India's FSSAI Food Category System (1.0-16.0), permitted INS food additives, Annexure-1 groups, and GMP limits",
+  "category": "Health",
+  "repo": "https://github.com/shrinivas-sn/india-fssai-additives-api",
+  "source": {
+    "name": "Food Safety and Standards Authority of India (FSSAI), Ministry of Health & Family Welfare, Government of India",
+    "url": "https://www.fssai.gov.in/",
+    "license": "FSSAI GIGW Copyright Policy (eastregion.fssai.gov.in/website-policy.php & foscos.fssai.gov.in): free reproduction with accurate rendering and source attribution"
+  },
+  "not_provided": [
+    "Per-INS functional class tags in Tables 1-15 (Appendix A Section III defines the 27 official functional classes, while Tables 1-15 do not map each INS row to a class)",
+    "Product-level FSSAI license/FBO registration lookup or branded food barcode scanning",
+    "Contaminants, toxins, and microbiological standards outside Appendix A food additive provisions"
+  ],
+  "stack": {
+    "runtime": "node22",
+    "backend": "express5",
+    "frontend": "react18-vite5",
+    "storage": "committed-json"
+  },
+  "deploy": {
+    "portal_url": "https://india-fssai-additives-api.vercel.app",
+    "api_base_url": "https://india-fssai-additives-api.vercel.app",
+    "health_path": "/health",
+    "warmup_path": "/v1/meta"
+  },
+  "routes": [
+    { "path": "/", "base": "portal", "kind": "page" },
+    { "path": "/docs", "base": "portal", "kind": "page" },
+    { "path": "/playground", "base": "portal", "kind": "page" },
+    { "path": "/guides", "base": "portal", "kind": "page" },
+    { "path": "/status", "base": "portal", "kind": "page" },
+    { "path": "/v1/additives?q=benzoate", "base": "api", "kind": "api" },
+    { "path": "/v1/additives/211", "base": "api", "kind": "api" },
+    { "path": "/v1/categories?level=1", "base": "api", "kind": "api" },
+    { "path": "/v1/categories/1.1.2", "base": "api", "kind": "api" },
+    { "path": "/v1/categories/1.1.2/additives", "base": "api", "kind": "api" },
+    { "path": "/v1/notes?note=52", "base": "api", "kind": "api" },
+    { "path": "/v1/functional-classes", "base": "api", "kind": "api" },
+    { "path": "/v1/meta", "base": "api", "kind": "api" },
+    { "path": "/health", "base": "api", "kind": "api" }
+  ],
+  "submission": {
+    "terms": ["fssai", "food additives ins", "india food category", "fssai appendix a"],
+    "targets": [
+      {
+        "repo": "public-apis/public-apis",
+        "row": {
+          "title": "India FSSAI Additives",
+          "url": "https://india-fssai-additives-api.vercel.app/docs",
+          "description": "Official FSSAI food categories (1.0-16.0), INS additives, GMP rules, and max limits",
+          "category": "Health",
+          "auth": "No",
+          "https": "Yes",
+          "cors": "Yes"
+        }
+      }
+    ]
+  }
+}

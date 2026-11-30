@@ -2,12 +2,15 @@
 .env.local
 .env.*.local
 node_modules/
+frontend/node_modules/
 dist/
+frontend/dist/
 build/
 .superpowers/
 .vercel/
 coverage/
 seo/
+.mobile-check/
 ingest/raw/
 .venv/
 __pycache__/

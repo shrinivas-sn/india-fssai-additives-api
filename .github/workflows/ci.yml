@@ -14,4 +14,7 @@ jobs:
         with:
           node-version: '22'
       - run: npm ci --no-audit --no-fund
-      - run: npm run verify
+      - name: Verify tests, build, and SEO
+        env:
+          SITE_URL: https://india-fssai-additives-api.vercel.app
+        run: npm run verify
