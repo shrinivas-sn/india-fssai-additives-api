@@ -1,0 +1,16 @@
+.env
+.env.local
+.env.*.local
+node_modules/
+dist/
+build/
+.superpowers/
+.vercel/
+coverage/
+seo/
+ingest/raw/
+.venv/
+__pycache__/
+*.log
+.DS_Store
+Thumbs.db
