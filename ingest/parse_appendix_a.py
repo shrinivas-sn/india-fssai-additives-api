@@ -368,8 +368,11 @@ def extract_tables_1_to_15(doc):
                         break
                 if not current_cat_code:
                     continue
-                if current_table == 13 and re.search(r"Food additive provisions for the products", cols[2], re.I):
-                    merged_prose = " ".join(c for c in cols[2:] if c).strip()
+                if current_table == 13 and re.search(r"Food\s+additive", " ".join(cols[2:]), re.I) and re.search(r"provisions", " ".join(cols[2:]), re.I):
+                    merged_prose = join_words([
+                        w for w in words
+                        if y0 - 1 <= (w[1] + w[3]) / 2 <= y1 + 1 and xs[2] <= (w[0] + w[2]) / 2 < xs[6] + 3
+                    ])
                     rows.append({
                         "page": pno,
                         "table": 13,
