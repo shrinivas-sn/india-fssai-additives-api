@@ -1,0 +1,1192 @@
+{
+  "additives": [
+    {
+      "ins": "260",
+      "name": "Acetic acid, glacial"
+    },
+    {
+      "ins": "472a",
+      "name": "Acetic and fatty acid esters of glycerol"
+    },
+    {
+      "ins": "1422",
+      "name": "Acetylated distarch adipate"
+    },
+    {
+      "ins": "1414",
+      "name": "Acetylated distarch phosphate"
+    },
+    {
+      "ins": "1451",
+      "name": "Acetylated oxidized starch"
+    },
+    {
+      "ins": "1401",
+      "name": "Acid-treated starch"
+    },
+    {
+      "ins": "406",
+      "name": "Agar"
+    },
+    {
+      "ins": "400",
+      "name": "Alginic acid"
+    },
+    {
+      "ins": "1402",
+      "name": "Alkaline treated starch"
+    },
+    {
+      "ins": "403",
+      "name": "Ammonium alginate"
+    },
+    {
+      "ins": "503(i)",
+      "name": "Ammonium carbonate"
+    },
+    {
+      "ins": "510",
+      "name": "Ammonium chloride"
+    },
+    {
+      "ins": "503(ii)",
+      "name": "Ammonium hydrogen carbonate"
+    },
+    {
+      "ins": "527",
+      "name": "Ammonium hydroxide"
+    },
+    {
+      "ins": "1100(i)",
+      "name": "alpha-Amylase from Aspergillus oryzae var."
+    },
+    {
+      "ins": "1100(iv)",
+      "name": "alpha-Amylase from Bacillus megaterium expressed in Bacillus subtilis"
+    },
+    {
+      "ins": "1100(v)",
+      "name": "alpha-Amylase from Bacillus stearothermophilus expressed in Bacillus subtilis"
+    },
+    {
+      "ins": "1100(ii)",
+      "name": "alpha-Amylase from Bacillus stearothermophilus"
+    },
+    {
+      "ins": "1100(iii)",
+      "name": "alpha-Amylase from Bacillus subtilis"
+    },
+    {
+      "ins": "300",
+      "name": "Ascorbic acid, L-"
+    },
+    {
+      "ins": "162",
+      "name": "Beet red"
+    },
+    {
+      "ins": "1403",
+      "name": "Bleached starch"
+    },
+    {
+      "ins": "1101(iii)",
+      "name": "Bromelain"
+    },
+    {
+      "ins": "629",
+      "name": "Calcium 5'-guanylate"
+    },
+    {
+      "ins": "633",
+      "name": "Calcium 5'-inosinate"
+    },
+    {
+      "ins": "634",
+      "name": "Calcium 5'-ribonucleotides"
+    },
+    {
+      "ins": "263",
+      "name": "Calcium acetate"
+    },
+    {
+      "ins": "404",
+      "name": "Calcium alginate"
+    },
+    {
+      "ins": "302",
+      "name": "Calcium ascorbate"
+    },
+    {
+      "ins": "170(i)",
+      "name": "Calcium carbonate"
+    },
+    {
+      "ins": "509",
+      "name": "Calcium chloride"
+    },
+    {
+      "ins": "623",
+      "name": "Calcium di-L-glutamate"
+    },
+    {
+      "ins": "578",
+      "name": "Calcium gluconate"
+    },
+    {
+      "ins": "526",
+      "name": "Calcium hydroxide"
+    },
+    {
+      "ins": "327",
+      "name": "Calcium lactate"
+    },
+    {
+      "ins": "352(ii)",
+      "name": "Calcium malate, DL-"
+    },
+    {
+      "ins": "529",
+      "name": "Calcium oxide"
+    },
+    {
+      "ins": "282",
+      "name": "Calcium propionate"
+    },
+    {
+      "ins": "552",
+      "name": "Calcium silicate"
+    },
+    {
+      "ins": "516",
+      "name": "Calcium sulfate"
+    },
+    {
+      "ins": "150a",
+      "name": "Caramel I – plain caramel"
+    },
+    {
+      "ins": "1100(vi)",
+      "name": "Carbohydrase from Bacillus licheniformis"
+    },
+    {
+      "ins": "290",
+      "name": "Carbon dioxide"
+    },
+    {
+      "ins": "410",
+      "name": "Carob bean gum"
+    },
+    {
+      "ins": "407",
+      "name": "Carrageenan"
+    },
+    {
+      "ins": "427",
+      "name": "Cassia gum"
+    },
+    {
+      "ins": "140",
+      "name": "Chlorophylls"
+    },
+    {
+      "ins": "330",
+      "name": "Citric acid"
+    },
+    {
+      "ins": "472c",
+      "name": "Citric and fatty acid esters of glycerol"
+    },
+    {
+      "ins": "468",
+      "name": "Cross-linked sodium carboxymethyl cellulose (Cross-linked- cellulose gum)"
+    },
+    {
+      "ins": "424",
+      "name": "Curdlan"
+    },
+    {
+      "ins": "457",
+      "name": "Cyclodextrin, alpha-"
+    },
+    {
+      "ins": "458",
+      "name": "Cyclodextrin, gamma-"
+    },
+    {
+      "ins": "1504(i)",
+      "name": "Cyclotetraglucose"
+    },
+    {
+      "ins": "1504(ii)",
+      "name": "Cyclotetraglucose syrup"
+    },
+    {
+      "ins": "1400",
+      "name": "Dextrins, roasted starch"
+    },
+    {
+      "ins": "628",
+      "name": "Dipotassium 5'-guanylate"
+    },
+    {
+      "ins": "627",
+      "name": "Disodium 5'-guanylate"
+    },
+    {
+      "ins": "631",
+      "name": "Disodium 5'-inosinate"
+    },
+    {
+      "ins": "635",
+      "name": "Disodium 5'-ribonucleotides"
+    },
+    {
+      "ins": "1412",
+      "name": "Distarch phosphate"
+    },
+    {
+      "ins": "315",
+      "name": "Erythorbic acid (Isoascorbic acid)"
+    },
+    {
+      "ins": "968",
+      "name": "Erythritol"
+    },
+    {
+      "ins": "462",
+      "name": "Ethyl cellulose"
+    },
+    {
+      "ins": "467",
+      "name": "Ethyl hydroxyethyl cellulose"
+    },
+    {
+      "ins": "297",
+      "name": "Fumaric acid"
+    },
+    {
+      "ins": "418",
+      "name": "Gellan gum"
+    },
+    {
+      "ins": "575",
+      "name": "Glucono delta-lactone"
+    },
+    {
+      "ins": "1102",
+      "name": "Glucose oxidase (Note FS01)"
+    },
+    {
+      "ins": "620",
+      "name": "Glutamic acid, L(+)-"
+    },
+    {
+      "ins": "422",
+      "name": "Glycerol"
+    },
+    {
+      "ins": "626",
+      "name": "Guanylic acid, 5'-"
+    },
+    {
+      "ins": "412",
+      "name": "Guar gum"
+    },
+    {
+      "ins": "414",
+      "name": "Gum arabic (Acacia gum)"
+    },
+    {
+      "ins": "507",
+      "name": "Hydrochloric acid"
+    },
+    {
+      "ins": "463",
+      "name": "Hydroxypropyl cellulose"
+    },
+    {
+      "ins": "1442",
+      "name": "Hydroxypropyl distarch phosphate"
+    },
+    {
+      "ins": "464",
+      "name": "Hydroxypropyl methyl cellulose"
+    },
+    {
+      "ins": "1440",
+      "name": "Hydroxypropyl starch"
+    },
+    {
+      "ins": "630",
+      "name": "Inosinic acid, 5'-"
+    },
+    {
+      "ins": "953",
+      "name": "Isomalt (Hydrogenated isomaltulose)"
+    },
+    {
+      "ins": "416",
+      "name": "Karaya gum"
+    },
+    {
+      "ins": "425",
+      "name": "Konjac flour"
+    },
+    {
+      "ins": "270",
+      "name": "Lactic acid, L-, D- and DL-"
+    },
+    {
+      "ins": "472b",
+      "name": "Lactic and fatty acid esters of glycerol"
+    },
+    {
+      "ins": "966",
+      "name": "Lactitol"
+    },
+    {
+      "ins": "322(i)",
+      "name": "Lecithins"
+    },
+    {
+      "ins": "322(ii)",
+      "name": "Lecithins"
+    },
+    {
+      "ins": "1104",
+      "name": "Lipases (Note FS02)"
+    },
+    {
+      "ins": "160d(iii)",
+      "name": "Lycopene, Blakeslea trispora"
+    },
+    {
+      "ins": "160d(i)",
+      "name": "Lycopene, synthetic"
+    },
+    {
+      "ins": "160d(ii)",
+      "name": "Lycopene, tomato"
+    },
+    {
+      "ins": "504(i)",
+      "name": "Magnesium carbonate"
+    },
+    {
+      "ins": "511",
+      "name": "Magnesium chloride"
+    },
+    {
+      "ins": "625",
+      "name": "Magnesium di-L-glutamate"
+    },
+    {
+      "ins": "580",
+      "name": "Magnesium gluconate"
+    },
+    {
+      "ins": "528",
+      "name": "Magnesium hydroxide"
+    },
+    {
+      "ins": "504(ii)",
+      "name": "Magnesium hydroxide carbonate"
+    },
+    {
+      "ins": "329",
+      "name": "Magnesium lactate, DL-"
+    },
+    {
+      "ins": "530",
+      "name": "Magnesium oxide"
+    },
+    {
+      "ins": "553(i)",
+      "name": "Magnesium silicate, synthetic"
+    },
+    {
+      "ins": "470(iii)",
+      "name": "Magnesium stearate"
+    },
+    {
+      "ins": "518",
+      "name": "Magnesium sulfate"
+    },
+    {
+      "ins": "296",
+      "name": "Malic acid, DL-"
+    },
+    {
+      "ins": "965(i)",
+      "name": "Maltitol"
+    },
+    {
+      "ins": "965(ii)",
+      "name": "Maltitol syrup"
+    },
+    {
+      "ins": "421",
+      "name": "Mannitol"
+    },
+    {
+      "ins": "461",
+      "name": "Methyl cellulose"
+    },
+    {
+      "ins": "465",
+      "name": "Methyl ethyl cellulose"
+    },
+    {
+      "ins": "460(i)",
+      "name": "Microcrystalline cellulose (Cellulose gel)"
+    },
+    {
+      "ins": "471",
+      "name": "Mono- and di-glycerides of fatty acids"
+    },
+    {
+      "ins": "624",
+      "name": "Monoammonium L-glutamate"
+    },
+    {
+      "ins": "622",
+      "name": "Monopotassium L-glutamate"
+    },
+    {
+      "ins": "621",
+      "name": "Monosodium L-glutamate"
+    },
+    {
+      "ins": "1410",
+      "name": "Monostarch phosphate"
+    },
+    {
+      "ins": "941",
+      "name": "Nitrogen"
+    },
+    {
+      "ins": "942",
+      "name": "Nitrous oxide"
+    },
+    {
+      "ins": "1404",
+      "name": "Oxidized starch"
+    },
+    {
+      "ins": "1101(ii)",
+      "name": "Papain"
+    },
+    {
+      "ins": "440",
+      "name": "Pectins"
+    },
+    {
+      "ins": "1413",
+      "name": "Phosphated distarch phosphate"
+    },
+    {
+      "ins": "1200",
+      "name": "Polydextroses"
+    },
+    {
+      "ins": "964",
+      "name": "Polyglycitol syrup"
+    },
+    {
+      "ins": "1202",
+      "name": "Polyvinylpyrrolidone, insoluble"
+    },
+    {
+      "ins": "632",
+      "name": "Potassium 5’-inosinate"
+    },
+    {
+      "ins": "261",
+      "name": "Potassium acetates"
+    },
+    {
+      "ins": "402",
+      "name": "Potassium alginate"
+    },
+    {
+      "ins": "303",
+      "name": "Potassium ascorbate"
+    },
+    {
+      "ins": "501(i)",
+      "name": "Potassium carbonate"
+    },
+    {
+      "ins": "508",
+      "name": "Potassium chloride"
+    },
+    {
+      "ins": "332(i)",
+      "name": "Potassium dihydrogen citrate"
+    },
+    {
+      "ins": "577",
+      "name": "Potassium gluconate"
+    },
+    {
+      "ins": "501(ii)",
+      "name": "Potassium hydrogen carbonate"
+    },
+    {
+      "ins": "515(ii)",
+      "name": "Potassium hydrogen sulfate"
+    },
+    {
+      "ins": "525",
+      "name": "Potassium hydroxide"
+    },
+    {
+      "ins": "326",
+      "name": "Potassium lactate"
+    },
+    {
+      "ins": "351(ii)",
+      "name": "Potassium malate"
+    },
+    {
+      "ins": "283",
+      "name": "Potassium propionate"
+    },
+    {
+      "ins": "515(i)",
+      "name": "Potassium sulfate"
+    },
+    {
+      "ins": "460(ii)",
+      "name": "Powdered cellulose"
+    },
+    {
+      "ins": "407a",
+      "name": "Processed eucheuma seaweed"
+    },
+    {
+      "ins": "944",
+      "name": "Propane"
+    },
+    {
+      "ins": "280",
+      "name": "Propionic acid"
+    },
+    {
+      "ins": "1101(i)",
+      "name": "Protease"
+    },
+    {
+      "ins": "1204",
+      "name": "Pullulan"
+    },
+    {
+      "ins": "470(i)",
+      "name": "Salts of myristic, palmitic and stearic acids with ammonia, calcium, potassium and sodium"
+    },
+    {
+      "ins": "470(ii)",
+      "name": "Salts of oleic acid with calcium, potassium and sodium"
+    },
+    {
+      "ins": "551",
+      "name": "Silicon dioxide, amorphous"
+    },
+    {
+      "ins": "350(ii)",
+      "name": "Sodium DL-malate"
+    },
+    {
+      "ins": "262(i)",
+      "name": "Sodium acetate"
+    },
+    {
+      "ins": "401",
+      "name": "Sodium alginate"
+    },
+    {
+      "ins": "301",
+      "name": "Sodium ascorbate"
+    },
+    {
+      "ins": "500(i)",
+      "name": "Sodium carbonate"
+    },
+    {
+      "ins": "466",
+      "name": "Carboxymethyl cellulose"
+    },
+    {
+      "ins": "469",
+      "name": "Sodium carboxymethyl cellulose, enzymatically hydrolysed (Cellulose gum, enzymatically hydrolyzed)"
+    },
+    {
+      "ins": "331(i)",
+      "name": "Sodium dihydrogen citrate"
+    },
+    {
+      "ins": "316",
+      "name": "Sodium erythorbate (Sodium isoascorbate)"
+    },
+    {
+      "ins": "365",
+      "name": "Sodium fumarates"
+    },
+    {
+      "ins": "576",
+      "name": "Sodium gluconate"
+    },
+    {
+      "ins": "350(i)",
+      "name": "Sodium hydrogen DL-malate"
+    },
+    {
+      "ins": "500(ii)",
+      "name": "Sodium hydrogen carbonate"
+    },
+    {
+      "ins": "514(ii)",
+      "name": "Sodium hydrogen sulfate"
+    },
+    {
+      "ins": "524",
+      "name": "Sodium hydroxide"
+    },
+    {
+      "ins": "325",
+      "name": "Sodium lactate"
+    },
+    {
+      "ins": "281",
+      "name": "Sodium propionate"
+    },
+    {
+      "ins": "500(iii)",
+      "name": "Sodium sesquicarbonate"
+    },
+    {
+      "ins": "514(i)",
+      "name": "Sodium sulfate"
+    },
+    {
+      "ins": "420(i)",
+      "name": "Sorbitol"
+    },
+    {
+      "ins": "420(ii)",
+      "name": "Sorbitol syrup"
+    },
+    {
+      "ins": "1420",
+      "name": "Starch acetate"
+    },
+    {
+      "ins": "1450",
+      "name": "Starch sodium octenyl succinate"
+    },
+    {
+      "ins": "1405",
+      "name": "Starches, enzyme treated"
+    },
+    {
+      "ins": "553(iii)",
+      "name": "Talc"
+    },
+    {
+      "ins": "417",
+      "name": "Tara gum"
+    },
+    {
+      "ins": "957",
+      "name": "Thaumatin"
+    },
+    {
+      "ins": "171",
+      "name": "Titanium dioxide"
+    },
+    {
+      "ins": "413",
+      "name": "Tragacanth gum"
+    },
+    {
+      "ins": "1518",
+      "name": "Triacetin"
+    },
+    {
+      "ins": "380",
+      "name": "Triammonium citrate"
+    },
+    {
+      "ins": "333(iii)",
+      "name": "Tricalcium citrate"
+    },
+    {
+      "ins": "332(ii)",
+      "name": "Tripotassium citrate"
+    },
+    {
+      "ins": "331(iii)",
+      "name": "Trisodium citrate"
+    },
+    {
+      "ins": "415",
+      "name": "Xanthan gum"
+    },
+    {
+      "ins": "967",
+      "name": "Xylitol"
+    }
+  ],
+  "exclusions": [
+    {
+      "sr_no": "1",
+      "category_code": "1.1.1",
+      "category_name": "Milk and buttermilk (plain) (excluding heat-treated buttermilk)"
+    },
+    {
+      "sr_no": "2",
+      "category_code": "1.1.1.1",
+      "category_name": "Milk (plain)"
+    },
+    {
+      "sr_no": "3",
+      "category_code": "1.1.1.2",
+      "category_name": "Buttermilk (plain)"
+    },
+    {
+      "sr_no": "4",
+      "category_code": "1.2",
+      "category_name": "Fermented and renneted milk products (plain) excluding food category 1.1.2 (dairy based drinks)"
+    },
+    {
+      "sr_no": "5",
+      "category_code": "1.2.1",
+      "category_name": "Fermented and renneted milk products (plain), excluding food category 1.1.2 (dairy-based drinks)"
+    },
+    {
+      "sr_no": "6",
+      "category_code": "1.2.1.1",
+      "category_name": "Fermented milks (plain), not heat-treated after fermentation"
+    },
+    {
+      "sr_no": "7",
+      "category_code": "1.2.1.2",
+      "category_name": "Fermented milks (plain), heat-treated after fermentation"
+    },
+    {
+      "sr_no": "8",
+      "category_code": "1.2.2",
+      "category_name": "Renneted milk (plain)"
+    },
+    {
+      "sr_no": "9",
+      "category_code": "1.4.1",
+      "category_name": "Pasteurized cream (plain)"
+    },
+    {
+      "sr_no": "10",
+      "category_code": "1.4.2",
+      "category_name": "Sterilized and UHT creams, whipping or whipped creams, and reduced fat creams (plain)"
+    },
+    {
+      "sr_no": "11",
+      "category_code": "1.6.3",
+      "category_name": "Whey Cheese"
+    },
+    {
+      "sr_no": "12",
+      "category_code": "1.6.6",
+      "category_name": "Whey protein cheese"
+    },
+    {
+      "sr_no": "13",
+      "category_code": "1.8.2",
+      "category_name": "Dried whey and whey products, excluding whey cheese"
+    },
+    {
+      "sr_no": "14",
+      "category_code": "2.1",
+      "category_name": "Fats and oils essentially free from water"
+    },
+    {
+      "sr_no": "15",
+      "category_code": "2.1.1",
+      "category_name": "Butter oil, anhydrous milkfat, ghee"
+    },
+    {
+      "sr_no": "16",
+      "category_code": "2.1.2",
+      "category_name": "Vegetable oils and fats"
+    },
+    {
+      "sr_no": "17",
+      "category_code": "2.1.3",
+      "category_name": "Lard, tallow, fish oil, and other animal fats"
+    },
+    {
+      "sr_no": "18",
+      "category_code": "2.2.1",
+      "category_name": "Butter"
+    },
+    {
+      "sr_no": "19",
+      "category_code": "4.1.1",
+      "category_name": "Fresh fruit"
+    },
+    {
+      "sr_no": "20",
+      "category_code": "4.1.1.1",
+      "category_name": "Untreated fresh fruit"
+    },
+    {
+      "sr_no": "21",
+      "category_code": "4.1.1.2",
+      "category_name": "Surface-treated fresh fruit"
+    },
+    {
+      "sr_no": "22",
+      "category_code": "4.1.1.3",
+      "category_name": "Peeled or cut, minimally processed fruit"
+    },
+    {
+      "sr_no": "23",
+      "category_code": "4.2.1",
+      "category_name": "Fresh vegetables (including mushrooms and fungi, roots and tubers, pulses and legumes,and aloe vera), seaweeds, and nuts and seeds"
+    },
+    {
+      "sr_no": "24",
+      "category_code": "4.2.1.1",
+      "category_name": "Untreated fresh vegetables (including mushrooms and fungi, roots and tubers, pulses and legumes [(including soybeans)], and aloe vera), seaweeds, and nuts and seeds"
+    },
+    {
+      "sr_no": "25",
+      "category_code": "4.2.1.2",
+      "category_name": "Surface-treated fresh vegetables (including mushrooms and fungi, roots and tubers, pulses and legumes, and aloe vera), seaweeds, and nuts and seeds"
+    },
+    {
+      "sr_no": "26",
+      "category_code": "4.2.1.3",
+      "category_name": "Peeled, cut or shredded minimally processed vegetables ((including mushrooms and fungi, roots and tubers, fresh pulses and legumes, and aloe vera) sea weeds, nuts and seeds) Amendment for substitution of highlighted provision processed and packaged vegetables [This amendment shall come into force on 1st May, 2025]"
+    },
+    {
+      "sr_no": "27",
+      "category_code": "4.2.2.1",
+      "category_name": "Frozen vegetables (including mushrooms and fungi, roots and tubers, pulses and legumes, and aloe vera), seaweeds, and nuts and seeds"
+    },
+    {
+      "sr_no": "28",
+      "category_code": "4.2.2.7",
+      "category_name": "Fermented vegetable (including mushrooms and fungi, roots and tubers, pulses and legumes, and aloe vera), and seaweed products, excluding fermented soybean products of food categories 6.8.6, 6.8.7, 12.9.1, 12.9.2.1 and 12.9.2.3"
+    },
+    {
+      "sr_no": "29",
+      "category_code": "6.1",
+      "category_name": "Whole, broken or flaked grain, including rice"
+    },
+    {
+      "sr_no": "30",
+      "category_code": "6.2",
+      "category_name": "Flours and starches (including soybean powder)"
+    },
+    {
+      "sr_no": "31",
+      "category_code": "6.2.1",
+      "category_name": "Flours"
+    },
+    {
+      "sr_no": "32",
+      "category_code": "6.2.2",
+      "category_name": "Starches"
+    },
+    {
+      "sr_no": "33",
+      "category_code": "6.4.1",
+      "category_name": "Fresh pastas and noodles and like products"
+    },
+    {
+      "sr_no": "34",
+      "category_code": "6.4.2",
+      "category_name": "Dried pastas and noodles and like products"
+    },
+    {
+      "sr_no": "35",
+      "category_code": "8.1",
+      "category_name": "Fresh meat, poultry, and game"
+    },
+    {
+      "sr_no": "36",
+      "category_code": "8.1.1",
+      "category_name": "Fresh meat, poultry, and game, whole pieces or cuts"
+    },
+    {
+      "sr_no": "37",
+      "category_code": "8.1.2",
+      "category_name": "Fresh meat, poultry, and game, comminuted"
+    },
+    {
+      "sr_no": "38",
+      "category_code": "9.1",
+      "category_name": "Fresh fish and fish products, including molluscs, crustaceans and echinoderms"
+    },
+    {
+      "sr_no": "39",
+      "category_code": "9.1.1",
+      "category_name": "Fresh fish"
+    },
+    {
+      "sr_no": "40",
+      "category_code": "9.1.2",
+      "category_name": "Fresh mollusks, crustaceans, and echinoderms"
+    },
+    {
+      "sr_no": "41",
+      "category_code": "9.2",
+      "category_name": "Processed fish and fish products, including molluscs, crustaceans and echinoderms"
+    },
+    {
+      "sr_no": "42",
+      "category_code": "9.2.1",
+      "category_name": "Frozen fish, fish fillets, and fish products, including mollusks, crustaceans, and echinoderms"
+    },
+    {
+      "sr_no": "43",
+      "category_code": "9.2.2",
+      "category_name": "Frozen battered fish, fish fillets, and fish products, including mollusks, crustaceans, and echinoderms"
+    },
+    {
+      "sr_no": "44",
+      "category_code": "9.2.3",
+      "category_name": "Frozen minced and creamed fish products, including mollusks, crustaceans, and echinoderms"
+    },
+    {
+      "sr_no": "45",
+      "category_code": "9.2.4",
+      "category_name": "Cooked and/or fried fish and fish products, including mollusks, crustaceans, and echinoderms"
+    },
+    {
+      "sr_no": "46",
+      "category_code": "9.2.4.1",
+      "category_name": "Cooked fish and fish products"
+    },
+    {
+      "sr_no": "47",
+      "category_code": "9.2.4.2",
+      "category_name": "Cooked mollusks, crustaceans, and echinoderms"
+    },
+    {
+      "sr_no": "48",
+      "category_code": "9.2.4.3",
+      "category_name": "Fried fish and fish products, including mollusks, crustaceans, and echinoderms"
+    },
+    {
+      "sr_no": "49",
+      "category_code": "9.2.5",
+      "category_name": "Smoked, dried, fermented, and/or salted fish and fish products, including mollusks, crustaceans, and echinoderms"
+    },
+    {
+      "sr_no": "50",
+      "category_code": "10.1",
+      "category_name": "Fresh eggs"
+    },
+    {
+      "sr_no": "51",
+      "category_code": "10.2.1",
+      "category_name": "Liquid egg products"
+    },
+    {
+      "sr_no": "52",
+      "category_code": "10.2.2",
+      "category_name": "Frozen egg products"
+    },
+    {
+      "sr_no": "53",
+      "category_code": "11.1",
+      "category_name": "Refined and raw sugars"
+    },
+    {
+      "sr_no": "54",
+      "category_code": "11.1.1",
+      "category_name": "White sugar, dextrose anhydrous, dextrose monohydrate, fructose"
+    },
+    {
+      "sr_no": "55",
+      "category_code": "11.1.2",
+      "category_name": "Powdered sugar, powdered dextrose"
+    },
+    {
+      "sr_no": "56",
+      "category_code": "11.1.3",
+      "category_name": "Soft white sugar, soft brown sugar, glucose syrup, dried glucose syrup, raw cane sugar"
+    },
+    {
+      "sr_no": "57",
+      "category_code": "11.1.3.1",
+      "category_name": "Dried glucose syrup used to manufacture sugar confectionery"
+    },
+    {
+      "sr_no": "58",
+      "category_code": "11.1.3.2",
+      "category_name": "Glucose syrup used to manufacture sugar confectionery"
+    },
+    {
+      "sr_no": "59",
+      "category_code": "11.1.4",
+      "category_name": "Lactose"
+    },
+    {
+      "sr_no": "60",
+      "category_code": "11.1.5",
+      "category_name": "Plantation or mill white sugar"
+    },
+    {
+      "sr_no": "60A",
+      "category_code": "11.1.6",
+      "category_name": "Gur or Jaggery"
+    },
+    {
+      "sr_no": "60B",
+      "category_code": "11.1.6.1",
+      "category_name": "Cane Jaggery/Gur"
+    },
+    {
+      "sr_no": "60C",
+      "category_code": "11.1.6.2",
+      "category_name": "Palm Jaggery/Gur"
+    },
+    {
+      "sr_no": "60D",
+      "category_code": "11.1.6.3",
+      "category_name": "Date Jaggery/Gur"
+    },
+    {
+      "sr_no": "61",
+      "category_code": "11.2",
+      "category_name": "Brown sugar, excluding products of food category 11.1.3 (soft white sugar, soft brown sugar, glucose syrup, dried glucose syrup, raw cane sugar)"
+    },
+    {
+      "sr_no": "62",
+      "category_code": "11.3",
+      "category_name": "Sugar solutions and syrups, also (partially) inverted, including treacle and molasses, excluding products of food category 11.1.3 (soft white sugar, soft brown sugar, glucose syrup, dried glucose syrup, raw cane sugar)"
+    },
+    {
+      "sr_no": "63",
+      "category_code": "11.4",
+      "category_name": "Other sugars and syrups (e.g., xylose, maple syrup, sugar toppings)"
+    },
+    {
+      "sr_no": "64",
+      "category_code": "11.5",
+      "category_name": "Honey"
+    },
+    {
+      "sr_no": "65",
+      "category_code": "12.1",
+      "category_name": "Salt and salt substitutes"
+    },
+    {
+      "sr_no": "66",
+      "category_code": "12.1.1",
+      "category_name": "Salt"
+    },
+    {
+      "sr_no": "67",
+      "category_code": "12.1.2",
+      "category_name": "Salt substitutes"
+    },
+    {
+      "sr_no": "68",
+      "category_code": "12.2.1",
+      "category_name": "Herbs and spices (EXCLUDING SPICES)"
+    },
+    {
+      "sr_no": "69",
+      "category_code": "14.1.1",
+      "category_name": "Waters"
+    },
+    {
+      "sr_no": "70",
+      "category_code": "14.1.1.1",
+      "category_name": "Natural mineral waters and source waters"
+    },
+    {
+      "sr_no": "71",
+      "category_code": "14.1.1.2",
+      "category_name": "Table waters and soda waters"
+    },
+    {
+      "sr_no": "72",
+      "category_code": "14.1.2",
+      "category_name": "Fruit and vegetable juices"
+    },
+    {
+      "sr_no": "73",
+      "category_code": "14.1.2.1",
+      "category_name": "Fruit juice"
+    },
+    {
+      "sr_no": "74",
+      "category_code": "14.1.2.2",
+      "category_name": "Vegetable juice"
+    },
+    {
+      "sr_no": "75",
+      "category_code": "14.1.2.3",
+      "category_name": "Concentrates for fruit juice"
+    },
+    {
+      "sr_no": "76",
+      "category_code": "14.1.2.4",
+      "category_name": "Concentrates for vegetable juice"
+    },
+    {
+      "sr_no": "77",
+      "category_code": "14.1.3",
+      "category_name": "Fruit and vegetable nectars"
+    },
+    {
+      "sr_no": "78",
+      "category_code": "14.1.3.1",
+      "category_name": "Fruit nectar"
+    },
+    {
+      "sr_no": "79",
+      "category_code": "14.1.3.2",
+      "category_name": "Vegetable nectar"
+    },
+    {
+      "sr_no": "80",
+      "category_code": "14.1.3.3",
+      "category_name": "Concentrates for fruit nectar"
+    },
+    {
+      "sr_no": "81",
+      "category_code": "14.1.3.4",
+      "category_name": "Concentrates for vegetable nectar"
+    },
+    {
+      "sr_no": "82",
+      "category_code": "14.1.5",
+      "category_name": "Coffee, coffee substitutes, tea, herbal infusions, and other hot cereal beverages, excluding cocoa"
+    },
+    {
+      "sr_no": "83",
+      "category_code": "14.2.3",
+      "category_name": "Grape wines"
+    },
+    {
+      "sr_no": "84",
+      "category_code": "14.2.3.1",
+      "category_name": "Still grape wine"
+    },
+    {
+      "sr_no": "85",
+      "category_code": "14.2.3.2",
+      "category_name": "Sparkling and semi-sparkling grape wines"
+    },
+    {
+      "sr_no": "86",
+      "category_code": "14.2.3.3",
+      "category_name": "Fortified grape wine, grape liquor wine, and sweet grape wine"
+    }
+  ]
+}

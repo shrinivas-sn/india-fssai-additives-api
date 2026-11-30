@@ -1,0 +1,164 @@
+[
+  {
+    "sr_no": 1,
+    "name": "Acidity regulator",
+    "definition": "A food additive, which controls the acidity or alkalinity of a food.",
+    "technological_purpose": "Adjusting pH, acidity, alkalinity, and buffering activity."
+  },
+  {
+    "sr_no": 2,
+    "name": "Anti caking agent",
+    "definition": "A food additive, which reduces the tendency of components of food to adhere to one another.",
+    "technological_purpose": "Anticaking, anti-sticking, drying and dusting."
+  },
+  {
+    "sr_no": 3,
+    "name": "Antifoamin g agent",
+    "definition": "A food additive, which prevents or reduces foaming.",
+    "technological_purpose": "Antifoaming and de-foaming."
+  },
+  {
+    "sr_no": 4,
+    "name": "Antioxidant",
+    "definition": "A food additive, which prolongs the shelf-life of foods by protecting against deterioration caused by oxidation.",
+    "technological_purpose": "Antioxidant, antioxidant synergist, and antibrowning."
+  },
+  {
+    "sr_no": 5,
+    "name": "Bleaching agent",
+    "definition": "A food additive (non-flour use) used to decolorize food. Bleaching agents do not include pigments.",
+    "technological_purpose": "Decolorising, and bleaching."
+  },
+  {
+    "sr_no": 6,
+    "name": "Bulking agent",
+    "definition": "A food additive, which contributes to the bulk of a food without contributing significantly to its available energy value.",
+    "technological_purpose": "Bulkingand filling."
+  },
+  {
+    "sr_no": 7,
+    "name": "Carbonating agent",
+    "definition": "A food additive used to provide carbonation in a food.",
+    "technological_purpose": "Providing carbon dioxide gas."
+  },
+  {
+    "sr_no": 8,
+    "name": "Carrier",
+    "definition": "A food additive used to dissolve, dilute, disperse or otherwise physically modify a food additive or nutrient without altering its function (and without exerting any technological effect itself) in order to facilitate its handling, application or use of the food additive or nutrient.",
+    "technological_purpose": "Carrier, diluent and encapsulation."
+  },
+  {
+    "sr_no": 9,
+    "name": "Colour",
+    "definition": "A food additive, which adds or restores colour in a food.",
+    "technological_purpose": "Colour, decorative pigment, surface colourant for eye appeal"
+  },
+  {
+    "sr_no": 10,
+    "name": "Colour retention agent",
+    "definition": "A food additive, which stabilizes, retains or intensifies the colour of a food",
+    "technological_purpose": "Colour fixation/retention/ stabilization"
+  },
+  {
+    "sr_no": 11,
+    "name": "Emulsifier",
+    "definition": "A food additive, which forms or maintains a uniform emulsion of two or more phases in a food.",
+    "technological_purpose": "Emulsification,plasticization,dispersio n, surface action,inhibition of crystallization, density adjustment (flavouring oils in beverages), suspensionand clouding."
+  },
+  {
+    "sr_no": 12,
+    "name": "Emulsifying salt",
+    "definition": "A food additive, which, in the manufacture of processed food, rearranges proteins in order to prevent fat separation.",
+    "technological_purpose": "Prevention of fat separation, improving dispersion and blending/melding."
+  },
+  {
+    "sr_no": 13,
+    "name": "Firming agent",
+    "definition": "A food additive, which makes or keeps tissues of fruit or vegetables firm and crisp, or interacts with gelling agents to produce or strengthen a gel.",
+    "technological_purpose": "Texture retention and strengthening."
+  },
+  {
+    "sr_no": 14,
+    "name": "Flavour enhancer",
+    "definition": "A food additive, which enhances the existing taste and/or odour of a food.",
+    "technological_purpose": "Enhancement or potentiation of flavours."
+  },
+  {
+    "sr_no": 15,
+    "name": "Flour reatment agent",
+    "definition": "A food additive, which is added to flour or dough to improve its baking quality or colour.",
+    "technological_purpose": "Flour bleaching, improving, dough conditioning, and strengthening."
+  },
+  {
+    "sr_no": 16,
+    "name": "Foaming agent",
+    "definition": "A food additive, which makes it possible to form or maintain a uniform dispersion of a gaseous phase in a liquid or solid food.",
+    "technological_purpose": "Increased foaming, and aeration,"
+  },
+  {
+    "sr_no": 17,
+    "name": "Gelling agent",
+    "definition": "A food additive, which gives a food texture through formation of a gel.",
+    "technological_purpose": "Gel formation"
+  },
+  {
+    "sr_no": 18,
+    "name": "Glazing agent",
+    "definition": "A food additive, which when applied to the external surface of a food, imparts a shiny appearance or provides a protective coating.",
+    "technological_purpose": "Glazing, sealing, coating, surface- finishing, polishing, andfilm-forming."
+  },
+  {
+    "sr_no": 19,
+    "name": "Humectant",
+    "definition": "A food additive, which prevents food from drying out by counteracting the effect of a dry atmosphere.",
+    "technological_purpose": "Moisture retentionand wetting."
+  },
+  {
+    "sr_no": 20,
+    "name": "Packaging gas",
+    "definition": "A food additive gas, which is introduced into a container before, during or after filling with food with the intention to protect the food, for example, from oxidation or spoilage.",
+    "technological_purpose": "Providing inert gaseous atmosphere in packages."
+  },
+  {
+    "sr_no": 21,
+    "name": "Preservative",
+    "definition": "A food additive, which prolongs the shelf-life of a food by protecting against deterioration caused by microorganisms .",
+    "technological_purpose": "Shelf life extension through antimicrobial action."
+  },
+  {
+    "sr_no": 22,
+    "name": "Propellant",
+    "definition": "A food additive gas, which expels a food from a container",
+    "technological_purpose": "Expulsion of food from a container"
+  },
+  {
+    "sr_no": 23,
+    "name": "Raising agent",
+    "definition": "A food additive or a combination of food additives, which liberate(s) gas and thereby increase(s) the volume of a dough or batter.",
+    "technological_purpose": "Providing volume and body/texture."
+  },
+  {
+    "sr_no": 24,
+    "name": "Sequestrant",
+    "definition": "A food additive, which controls the availability of a cation.",
+    "technological_purpose": "Chelation of ions."
+  },
+  {
+    "sr_no": 25,
+    "name": "Stabilizer",
+    "definition": "A food additive, which makes it possible to maintain a uniform dispersion of two or more components.",
+    "technological_purpose": "Stabilizing of foams/ colloids/ emulsions."
+  },
+  {
+    "sr_no": 26,
+    "name": "Sweetener",
+    "definition": "A food additive (other than a mono- or disaccharide sugar), which imparts a sweet taste to a food.",
+    "technological_purpose": "Reduction of energy as a substitute to mono or disaccharide sugars"
+  },
+  {
+    "sr_no": 27,
+    "name": "Thickener",
+    "definition": "A food additive, which increases the viscosity of a food.",
+    "technological_purpose": "Providing body and texture and binding"
+  }
+]

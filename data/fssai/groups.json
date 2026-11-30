@@ -1,0 +1,407 @@
+[
+  {
+    "name": "SULFITES",
+    "members": [
+      {
+        "ins": "220",
+        "name": "Sulfur dioxide"
+      },
+      {
+        "ins": "221",
+        "name": "Sodium sulfite"
+      },
+      {
+        "ins": "222",
+        "name": "Sodium hydrogen sulfite"
+      },
+      {
+        "ins": "223",
+        "name": "Sodium disulfite"
+      },
+      {
+        "ins": "224",
+        "name": "Potassium metabisulfite"
+      },
+      {
+        "ins": "225",
+        "name": "Potassium sulfite"
+      },
+      {
+        "ins": "227",
+        "name": "Calcium hydrogen sulfite"
+      },
+      {
+        "ins": "228",
+        "name": "Potassium hydrogen sulfite"
+      },
+      {
+        "ins": "539",
+        "name": "Sodium thiosulfate"
+      }
+    ]
+  },
+  {
+    "name": "PHOSPHATES",
+    "members": [
+      {
+        "ins": "338",
+        "name": "Phosphoric acid"
+      },
+      {
+        "ins": "339(i)",
+        "name": "Sodium hydrogen phosphate"
+      },
+      {
+        "ins": "339(ii)",
+        "name": "Disodium hydrogen phosphate"
+      },
+      {
+        "ins": "339(iii)",
+        "name": "Trisodium orthophosphate"
+      },
+      {
+        "ins": "340(i)",
+        "name": "Potassium dihydrogen phosphate"
+      },
+      {
+        "ins": "340(ii)",
+        "name": "Dipotassium hydrogen phosphate"
+      },
+      {
+        "ins": "340(iii)",
+        "name": "Tripotassium ydrogen phosphate"
+      },
+      {
+        "ins": "341(i)",
+        "name": "Monocalcium orthophosphate"
+      },
+      {
+        "ins": "341(ii)",
+        "name": "Calcium hydrogen phosphate"
+      },
+      {
+        "ins": "341(iii)",
+        "name": "Tricalcium phosphate"
+      },
+      {
+        "ins": "342(i)",
+        "name": "Ammonium dihydrogen phosphate"
+      },
+      {
+        "ins": "342(ii)",
+        "name": "Diammonium Hydrogen phosphate"
+      },
+      {
+        "ins": "343(i)",
+        "name": "Magnesium phosphate"
+      },
+      {
+        "ins": "343(ii)",
+        "name": "Dimagnesium hydrogen phosphate"
+      },
+      {
+        "ins": "343(iii)",
+        "name": "Trimagnesium phosphate"
+      },
+      {
+        "ins": "450(i)",
+        "name": "Disodium diphosphate"
+      },
+      {
+        "ins": "450(ii)",
+        "name": "Trisodium diphosphate"
+      },
+      {
+        "ins": "450(iii)",
+        "name": "Tetrasodium diphosphate"
+      },
+      {
+        "ins": "450(v)",
+        "name": "Tetrapotassium diphosphate"
+      },
+      {
+        "ins": "450(vi)",
+        "name": "Dicalcium diphosphate"
+      },
+      {
+        "ins": "450(vii)",
+        "name": "Calcium dihydrogen diphosphate"
+      },
+      {
+        "ins": "451(i)",
+        "name": "Pentasodium triphosphate"
+      },
+      {
+        "ins": "451(ii)",
+        "name": "Pentapotassium triphosphate"
+      },
+      {
+        "ins": "452(i)",
+        "name": "Sodium polyphosphate"
+      },
+      {
+        "ins": "452(ii)",
+        "name": "Potassium polyphosphate"
+      },
+      {
+        "ins": "452(iii)",
+        "name": "Sodium calcium polyphosphate"
+      },
+      {
+        "ins": "452(iv)",
+        "name": "Calcium polyphosphate"
+      },
+      {
+        "ins": "452(v)",
+        "name": "Ammonium polyphosphate"
+      },
+      {
+        "ins": "450(ix)",
+        "name": "Magnesium dihydrogen diphosphate"
+      }
+    ]
+  },
+  {
+    "name": "RIBOFLAVINS",
+    "members": [
+      {
+        "ins": "101(i)",
+        "name": "Riboflavin, synthetic"
+      },
+      {
+        "ins": "101(ii)",
+        "name": "Riboflavin 5’-phosphate sodium"
+      },
+      {
+        "ins": "101(iii)",
+        "name": "Riboflavin (Bacillus subtilis)"
+      }
+    ]
+  },
+  {
+    "name": "ASCORBYL ESTERS",
+    "members": [
+      {
+        "ins": "304",
+        "name": "Ascorbyl palmitate"
+      },
+      {
+        "ins": "305",
+        "name": "Ascorbyl stearate"
+      }
+    ]
+  },
+  {
+    "name": "BENZOATES",
+    "members": [
+      {
+        "ins": "210",
+        "name": "Benzoic acid"
+      },
+      {
+        "ins": "211",
+        "name": "Sodium benzoate"
+      },
+      {
+        "ins": "212",
+        "name": "Potassium benzoate"
+      },
+      {
+        "ins": "213",
+        "name": "Calcium benzoate"
+      }
+    ]
+  },
+  {
+    "name": "CAROTENOIDS",
+    "members": [
+      {
+        "ins": "160a(i)",
+        "name": "beta-Carotenes (synthetic)"
+      },
+      {
+        "ins": "160a(iii)",
+        "name": "beta-Carotenes (Blakeslea trispora)"
+      },
+      {
+        "ins": "160e",
+        "name": "beta-apo-8’-Carotenal"
+      },
+      {
+        "ins": "160f",
+        "name": "beta-apo-8’-Carotenoic acid, ethyl ester"
+      }
+    ]
+  },
+  {
+    "name": "CHLOROPHYLLS AND CHLOROPHYLLINS, COPPER COMPLEXES",
+    "members": [
+      {
+        "ins": "141(i)",
+        "name": "Chlorophylls, copper complexes"
+      },
+      {
+        "ins": "141(ii)",
+        "name": "Chlorophyllin copper complexes, sodium and potassium salts"
+      }
+    ]
+  },
+  {
+    "name": "HYDROXYBENZOATES, PARA-",
+    "members": [
+      {
+        "ins": "214",
+        "name": "Ethyl para-hydroxybenzoate"
+      },
+      {
+        "ins": "218",
+        "name": "Methyl para-hydroxybenzoate"
+      }
+    ]
+  },
+  {
+    "name": "NITRITES",
+    "members": [
+      {
+        "ins": "249",
+        "name": "Potassium nitrite"
+      },
+      {
+        "ins": "250",
+        "name": "Sodium nitrite"
+      }
+    ]
+  },
+  {
+    "name": "QUILLAIA EXTRACTS",
+    "members": [
+      {
+        "ins": "999(ii)",
+        "name": "Quillaia extract type 2"
+      },
+      {
+        "ins": "999(i)",
+        "name": "Quillaia extract type I"
+      }
+    ]
+  },
+  {
+    "name": "SODIUM ALUMINIUM PHOSPHATES",
+    "members": [
+      {
+        "ins": "541(i)",
+        "name": "Sodium aluminium phosphate, acidic"
+      },
+      {
+        "ins": "541(ii)",
+        "name": "Sodium aluminium phosphate, basic"
+      }
+    ]
+  },
+  {
+    "name": "STEAROYL LACTYLATES",
+    "members": [
+      {
+        "ins": "482(i)",
+        "name": "Calcium stearoyl lactylate"
+      },
+      {
+        "ins": "481(i)",
+        "name": "Sodium stearoyl lactylate"
+      }
+    ]
+  },
+  {
+    "name": "THIODIPROPIONATES",
+    "members": [
+      {
+        "ins": "389",
+        "name": "Dilauryl thiodipropionate"
+      },
+      {
+        "ins": "388",
+        "name": "Thiodipropionic acid"
+      }
+    ]
+  },
+  {
+    "name": "TOCOPHEROLS",
+    "members": [
+      {
+        "ins": "307c",
+        "name": "dl-alpha-Tocopherol"
+      },
+      {
+        "ins": "307a",
+        "name": "d-alpha-Tocopherol"
+      },
+      {
+        "ins": "307b",
+        "name": "Tocopherol concentrate, mixed"
+      }
+    ]
+  },
+  {
+    "name": "SACCHARINS",
+    "members": [
+      {
+        "ins": "954(i)",
+        "name": "Saccharin"
+      },
+      {
+        "ins": "954(ii)",
+        "name": "Calcium saccharin"
+      },
+      {
+        "ins": "954(iii)",
+        "name": "Potassium saccharin"
+      },
+      {
+        "ins": "954(iv)",
+        "name": "Sodium saccharin"
+      }
+    ]
+  },
+  {
+    "name": "SORBATES",
+    "members": [
+      {
+        "ins": "200",
+        "name": "Sorbic acid"
+      },
+      {
+        "ins": "201",
+        "name": "Sodium sorbate"
+      },
+      {
+        "ins": "202",
+        "name": "Potassium sorbate"
+      },
+      {
+        "ins": "203",
+        "name": "Calcium sorbate"
+      }
+    ]
+  },
+  {
+    "name": "POLYSORBATES",
+    "members": [
+      {
+        "ins": "432",
+        "name": "Polyoxyethylene (20) sorbitan monolaurate"
+      },
+      {
+        "ins": "433",
+        "name": "Polyoxyethylene (20) sorbitan monooleate"
+      },
+      {
+        "ins": "434",
+        "name": "Polyoxyethylene (20) sorbitan monopalmitate"
+      },
+      {
+        "ins": "435",
+        "name": "Polyoxyethylene (20) sorbitan monostearate"
+      }
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "regulation": "Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — Appendix A",
+  "version": "Version 2 (04.11.2024)",
+  "fetched_at": "2026-11-30T15:42:48.044Z",
+  "attribution": "Food Safety and Standards Authority of India (FSSAI), Ministry of Health & Family Welfare, Government of India (fssai.gov.in) — Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011, Appendix A (Version 2, 04.11.2024)",
+  "disclaimer": "Structured JSON extracted from FSSAI Appendix A (Version 2, 04.11.2024). Always verify regulatory notes, group provisions, and Annex-to-GMP exclusions against the official Gazette text before commercial labelling.",
+  "source": {
+    "url": "https://www.fssai.gov.in/upload/uploadfiles/files/Appendix%20A(2).pdf",
+    "pages": 360,
+    "bytes": 5377376,
+    "sha256": "038fd9876f83776d2ea83371ad9bf7d1ad2855133b0e43b73dbe0fe72a4f9ada",
+    "last_modified": "Wed, 26 Aug 2026 08:57:41 GMT",
+    "etag": "\"6a8eaa85-520d60\""
+  },
+  "counts": {
+    "categories": 276,
+    "additives": 393,
+    "provisions": 3317,
+    "groups": 17,
+    "notes": 334,
+    "functional_classes": 27,
+    "gmp_additives": 184,
+    "gmp_exclusions": 90
+  }
+}
