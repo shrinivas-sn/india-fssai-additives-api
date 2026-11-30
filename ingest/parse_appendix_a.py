@@ -358,7 +358,7 @@ def extract_tables_1_to_15(doc):
                     cols.append(join_words(cw))
                 if not any(cols):
                     continue
-                if re.search(r"Food\s+Additive", cols[2], re.I) or re.search(r"\bINS\s*No", cols[3], re.I):
+                if (re.search(r"Food\s+Additive", cols[2], re.I) and not re.search(r"provisions", " ".join(cols[2:]), re.I)) or re.search(r"\bINS\s*No", cols[3], re.I):
                     continue
                 for cy0, cy1, c1, c2 in cat_blocks:
                     if cy0 <= ymid <= cy1:
