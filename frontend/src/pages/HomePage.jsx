@@ -87,6 +87,8 @@ export default function HomePage() {
     const cached = snapshot.featured_additives.find((a) => a.ins === selectedIns);
     if (cached && cached.provisions.length === cached.total_provisions) {
       setInsDetail(cached);
+      setInsLoading(false);
+      setInsError('');
       return;
     }
     const ctrl = new AbortController();
@@ -209,20 +211,34 @@ export default function HomePage() {
               Switch between INS additive permissions and food-category maximum levels.
             </p>
           </div>
-          <div className="mode-tabs" role="tablist" aria-label="Lookup mode">
+          <div
+            className="mode-tabs"
+            role="tablist"
+            aria-label="Lookup mode"
+            onKeyDown={(e) => {
+              if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+                e.preventDefault();
+                setMode((prev) => (prev === 'ins' ? 'category' : 'ins'));
+              }
+            }}
+          >
             <button
+              id="tab-ins"
               type="button"
               role="tab"
               aria-selected={mode === 'ins'}
+              aria-controls="panel-assay"
               className={`mode-tab${mode === 'ins' ? ' active' : ''}`}
               onClick={() => setMode('ins')}
             >
               INS Additive Lookup
             </button>
             <button
+              id="tab-category"
               type="button"
               role="tab"
               aria-selected={mode === 'category'}
+              aria-controls="panel-assay"
               className={`mode-tab${mode === 'category' ? ' active' : ''}`}
               onClick={() => setMode('category')}
             >
@@ -231,6 +247,7 @@ export default function HomePage() {
           </div>
         </div>
 
+        <div id="panel-assay" role="tabpanel" aria-labelledby={mode === 'ins' ? 'tab-ins' : 'tab-category'}>
         {mode === 'ins' ? (
           <div className="assay-grid">
             <div className="assay-left">
@@ -521,6 +538,7 @@ export default function HomePage() {
             </div>
           </div>
         )}
+        </div>
       </section>
 
       <section className="categories-overview" aria-label="FSSAI top-level food categories">

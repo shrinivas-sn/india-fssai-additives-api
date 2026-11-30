@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import CustomSelect from '../components/CustomSelect.jsx';
 import CodeSnippet from '../components/CodeSnippet.jsx';
 import JsonViewer from '../components/JsonViewer.jsx';
@@ -16,6 +16,10 @@ const ENDPOINT_PRESETS = [
   { value: '/v1/meta', label: 'GET /v1/meta (Provenance)' },
 ];
 
+function sanitizeRelativePath(raw) {
+  return `/${String(raw || '').trim().replace(/^\/+/, '')}`;
+}
+
 export default function PlaygroundPage() {
   const origin = useOrigin();
   const [selectedPreset, setSelectedPreset] = useState(ENDPOINT_PRESETS[0].value);
@@ -24,32 +28,47 @@ export default function PlaygroundPage() {
   const [statusLine, setStatusLine] = useState('');
   const [errorMsg, setErrorMsg] = useState('');
   const [payload, setPayload] = useState(null);
+  const reqCtrlRef = useRef(null);
 
-  const runRequest = async (targetPath, signal) => {
-    const cleanPath = targetPath.startsWith('/') ? targetPath : `/${targetPath}`;
+  const runRequest = async (targetPath) => {
+    const cleanPath = sanitizeRelativePath(targetPath);
+    if (reqCtrlRef.current) reqCtrlRef.current.abort();
+    const ctrl = new AbortController();
+    reqCtrlRef.current = ctrl;
+
     setLoading(true);
     setErrorMsg('');
     const t0 = performance.now();
     try {
-      const res = await fetch(cleanPath, { signal });
+      const res = await fetch(cleanPath, { signal: ctrl.signal });
       const elapsed = Math.round(performance.now() - t0);
-      const data = await res.json();
+      const text = await res.text();
       setStatusLine(`HTTP ${res.status} • ${elapsed} ms`);
-      setPayload(data);
+      try {
+        setPayload(JSON.parse(text));
+      } catch {
+        setPayload({
+          non_json_response: true,
+          status: res.status,
+          content_type: res.headers.get('content-type'),
+          body_preview: text.slice(0, 500),
+        });
+      }
     } catch (err) {
       if (err.name !== 'AbortError') {
         setErrorMsg(err.message || 'Request failed.');
       }
     } finally {
-      if (!signal?.aborted) setLoading(false);
+      if (!ctrl.signal.aborted) setLoading(false);
     }
   };
 
   useEffect(() => {
-    const ctrl = new AbortController();
-    runRequest(pathInput, ctrl.signal);
-    return () => ctrl.abort();
-  }, []); // initial sample load only
+    runRequest(pathInput);
+    return () => {
+      if (reqCtrlRef.current) reqCtrlRef.current.abort();
+    };
+  }, []);
 
   const handlePresetChange = (val) => {
     setSelectedPreset(val);
@@ -58,10 +77,12 @@ export default function PlaygroundPage() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    runRequest(pathInput);
+    const clean = sanitizeRelativePath(pathInput);
+    setPathInput(clean);
+    runRequest(clean);
   };
 
-  const fullUrl = `${origin}${pathInput.startsWith('/') ? pathInput : `/${pathInput}`}`;
+  const fullUrl = `${origin}${sanitizeRelativePath(pathInput)}`;
 
   return (
     <div className="container page-stack">

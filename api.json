@@ -48,6 +48,7 @@
     "targets": [
       {
         "repo": "public-apis/public-apis",
+        "pr": null,
         "row": {
           "title": "India FSSAI Additives",
           "url": "https://india-fssai-additives-api.vercel.app/docs",

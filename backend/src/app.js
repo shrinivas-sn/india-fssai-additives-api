@@ -31,6 +31,10 @@ export function createApp(options = {}) {
 
   app.set('trust proxy', options.trustProxy ?? 1);
   app.disable('x-powered-by');
+  app.use((req, res, next) => {
+    res.setHeader('X-Content-Type-Options', 'nosniff');
+    next();
+  });
   app.use(cors({ origin: '*', methods: ['GET', 'HEAD', 'OPTIONS'], allowedHeaders: ['Content-Type', 'Accept'] }));
 
   const limiter =
@@ -40,14 +44,16 @@ export function createApp(options = {}) {
           limit: options.rateLimitMax ?? 100,
           standardHeaders: false,
           legacyHeaders: false,
-          handler: (req, res) =>
-            res.status(429).json({
+          handler: (req, res) => {
+            res.setHeader('Cache-Control', 'no-store');
+            return res.status(429).json({
               success: false,
               error: {
                 code: 'RATE_LIMITED',
                 message: 'Too many requests. The limit is 100 requests per 15 minutes per IP address on each server instance.',
               },
-            }),
+            });
+          },
         })
       : (req, res, next) => next();
 
@@ -175,6 +181,7 @@ export function createApp(options = {}) {
       });
     }
     if (!options.quiet) console.error(err);
+    res.setHeader('Cache-Control', 'no-store');
     return res.status(500).json({
       success: false,
       error: { code: 'INTERNAL_ERROR', message: 'An unexpected internal server error occurred.' },

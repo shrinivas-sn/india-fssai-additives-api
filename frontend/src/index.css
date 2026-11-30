@@ -322,7 +322,7 @@ code {
 
 .mono-input { font-family: var(--font-mono); }
 
-.text-input:focus, .custom-select:focus, .btn:focus-visible, .mode-tab:focus-visible, .category-tile:focus-visible {
+.text-input:focus, .custom-select:focus, .btn:focus-visible, .mode-tab:focus-visible, .category-tile:focus-visible, .data-table tbody tr:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
@@ -606,10 +606,10 @@ code {
 
 @media (max-width: 900px) {
   .hero-panel, .assay-grid, .guides-layout, .provenance-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .filter-bar {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
