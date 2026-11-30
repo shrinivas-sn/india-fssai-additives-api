@@ -33,3 +33,7 @@ Decisions for `india-fssai-additives-api`. Written before the code that follows 
 - **Visual Identity (Clinical Food-Lab & Ingredient Label Assay):**
   - Differentiated from Apify's purple actor UI, FSSAI monochrome PDFs, Codex GSFA blue-grey tables, and sibling APIs (`india-nic-2025-api` Prussian blueprint/teal, `mandi-api` harvest, `calendar-api` dark): mineral-alabaster canvas (`#F6F8F5`), crisp white cards (`#FFFFFF`), recessed assay header (`#ECF1EC`), deep botanical charcoal ink (`#11221B`), muted sage-slate (`#475950`), regulatory chlorophyll green accent (`#166534`), caution amber (`#B45309`) for Notes/GMP exclusions/`No additives permitted`, hairline border (`#CBD8CE`). Typography: `Bricolage Grotesque` (headings), `DM Sans` (body), `JetBrains Mono` (INS numbers, category codes, `mg/kg` limits, JSON). Light-mode only, zero eyebrow labels.
 - **Implementation Workflow Choice (Stage 4b/4c):** Executing the bite-sized TDD plan directly in-session (`executing-plans` + `test-driven-development`), committing each verified unit cleanly on `main`.
+
+## 2026-11-30 — Quality Gates & Verification Audit (Stage 4d & 4e)
+
+- **Quality Gates (real-data-gate, no-ai-slop, no-ai-slop-writing, security/code-reviewer, prod-bug-auditor) — attempt 1: STARTED**
