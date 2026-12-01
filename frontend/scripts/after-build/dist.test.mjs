@@ -30,3 +30,11 @@ test('dist contains prerendered pages and 404.html with filled #root and noindex
   const notFound = fs.readFileSync(path.join(distDir, '404.html'), 'utf8');
   assert.match(notFound, /<meta name="robots" content="noindex"/i);
 });
+
+test('dist contains llms.txt and llms-full.txt', () => {
+  const llms = fs.readFileSync(path.join(distDir, 'llms.txt'), 'utf8');
+  const full = fs.readFileSync(path.join(distDir, 'llms-full.txt'), 'utf8');
+  assert.match(llms, /^# /);
+  assert.ok(llms.includes('/openapi.json'));
+  assert.ok(full.includes('## Documentation Page (/docs)'));
+});
