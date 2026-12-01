@@ -145,6 +145,13 @@ export default function DocsPage() {
           under FSSAI’s GIGW Copyright Policy ({REGULATION_LABEL}). Always retain statutory Notes and Annex-to-GMP exclusions alongside numerical limits.
         </p>
       </section>
+      <section className="panel">
+        <h2>Machine-Readable Specifications</h2>
+        <p>
+          Download the <a href="/openapi.json">OpenAPI 3.1 specification</a> (<code>/openapi.json</code>) or the{' '}
+          <a href="/llms.txt">LLMs index</a> (<code>/llms.txt</code>).
+        </p>
+      </section>
     </div>
   );
 }
