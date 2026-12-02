@@ -46,3 +46,9 @@ npm run ingest
 Code: MIT (see LICENSE). Data: FSSAI GIGW Copyright Policy (eastregion.fssai.gov.in/website-policy.php & foscos.fssai.gov.in): free reproduction with accurate rendering and source attribution
 
 Attribution: Food Safety and Standards Authority of India (FSSAI), Ministry of Health & Family Welfare, Government of India (fssai.gov.in) — Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011, Appendix A (Version 2, 04.11.2024)
+
+<!-- identity:start -->
+## Built by
+
+Built and maintained by [Shrinivas Nemagoudar](https://www.shrinivasn.com/) ([GitHub](https://github.com/shrinivas-sn)). Why this API exists, and how to report a bug, a data error or a feature request: [About page](https://india-fssai-additives-api.vercel.app/about).
+<!-- identity:end -->

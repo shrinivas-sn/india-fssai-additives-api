@@ -1,0 +1,12 @@
+{
+  "summary": "Why the India FSSAI Additives API exists: FSSAI food categories and permitted INS additives with limits as JSON, who built it, and how to report issues.",
+  "problem": "India's permitted food additives and their limits sit in Appendix A of the FSSAI food additive regulations, a long PDF. Checking whether an INS additive is allowed in a food category, and up to what limit, means searching that document by hand.",
+  "whyBuilt": "I built this API so food-tech, labelling and compliance tools can query food categories, INS numbers and limits with one keyless request, always with the regulatory notes that qualify them.",
+  "audiences": [
+    "Food-tech and label-compliance developers",
+    "Food technologists and quality teams",
+    "Students of food science and regulation"
+  ],
+  "howMade": "The data is parsed from Appendix A (Version 2, 04.11.2024) of the Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011, published by FSSAI, and keeps each limit's notes with it.",
+  "updated": "2026-12-02"
+}
