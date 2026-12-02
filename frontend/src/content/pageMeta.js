@@ -24,6 +24,11 @@ export const PAGE_META = {
     description:
       'Live /health probe, FSSAI Appendix A Version 2 SHA-256 provenance digest, and normalized dataset coverage counts.',
   },
+  '/about': {
+    title: 'About India FSSAI Additives API — why it exists and who built it',
+    description:
+      'Why the India FSSAI Additives API exists, who built it, how Appendix A is parsed, and how to report issues.',
+  },
 };
 
 export const NOT_FOUND_META = {
