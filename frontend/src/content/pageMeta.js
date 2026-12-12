@@ -9,6 +9,11 @@ export const PAGE_META = {
     description:
       'Complete endpoint reference, query filters, error codes, and FSSAI GIGW attribution rules for the keyless /v1 FSSAI Food Additives REST API.',
   },
+  '/ins-number-list': {
+    title: 'INS Number List (FSSAI) — Permitted Food Additives',
+    description:
+      'Full INS number list of food additives permitted by FSSAI, with functional class and the food categories that allow each one. Free.',
+  },
   '/playground': {
     title: 'Interactive API Playground — India FSSAI Additives API',
     description:

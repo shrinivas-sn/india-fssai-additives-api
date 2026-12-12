@@ -1,0 +1,2940 @@
+{
+  "meta": {
+    "regulation": "Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 — Appendix A",
+    "version": "Version 2 (04.11.2024)",
+    "fetched_at": "2026-11-30T15:46:00.379Z",
+    "attribution": "Food Safety and Standards Authority of India (FSSAI), Ministry of Health & Family Welfare, Government of India (fssai.gov.in) — Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011, Appendix A (Version 2, 04.11.2024)",
+    "disclaimer": "Structured JSON extracted from FSSAI Appendix A (Version 2, 04.11.2024). Always verify regulatory notes, group provisions, and Annex-to-GMP exclusions against the official Gazette text before commercial labelling.",
+    "source": {
+      "url": "https://www.fssai.gov.in/upload/uploadfiles/files/Appendix%20A(2).pdf",
+      "pages": 360,
+      "bytes": 5377376,
+      "sha256": "038fd9876f83776d2ea83371ad9bf7d1ad2855133b0e43b73dbe0fe72a4f9ada",
+      "last_modified": "Wed, 26 Aug 2026 08:57:41 GMT",
+      "etag": "\"6a8eaa85-520d60\""
+    },
+    "counts": {
+      "categories": 276,
+      "additives": 393,
+      "provisions": 3318,
+      "groups": 17,
+      "notes": 334,
+      "functional_classes": 27,
+      "gmp_additives": 184,
+      "gmp_exclusions": 90
+    }
+  },
+  "additives": [
+    {
+      "ins": "38",
+      "name": "ETHYLENE DIAMINE TETRA ACETATES (EDTA)",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "100",
+      "name": "Curcumin",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 28
+    },
+    {
+      "ins": "100(i)",
+      "name": "Curcurmin",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 2
+    },
+    {
+      "ins": "100(ii)",
+      "name": "Turmeric",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "101(i)",
+      "name": "Riboflavin, synthetic",
+      "groups": [
+        "RIBOFLAVINS"
+      ],
+      "gmp_table": false,
+      "provision_count": 66
+    },
+    {
+      "ins": "101(ii)",
+      "name": "Riboflavin 5’-phosphate sodium",
+      "groups": [
+        "RIBOFLAVINS"
+      ],
+      "gmp_table": false,
+      "provision_count": 66
+    },
+    {
+      "ins": "101(iii)",
+      "name": "Riboflavin (Bacillus subtilis)",
+      "groups": [
+        "RIBOFLAVINS"
+      ],
+      "gmp_table": false,
+      "provision_count": 66
+    },
+    {
+      "ins": "102",
+      "name": "Tartrazine",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 17
+    },
+    {
+      "ins": "110",
+      "name": "Sunset yellow FCF",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 47
+    },
+    {
+      "ins": "122",
+      "name": "Carmoisine",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 17
+    },
+    {
+      "ins": "124",
+      "name": "Ponceau 4R",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 40
+    },
+    {
+      "ins": "127",
+      "name": "Erythrosine",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 19
+    },
+    {
+      "ins": "129",
+      "name": "Allura red AC",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 39
+    },
+    {
+      "ins": "132",
+      "name": "Indigotine (Indigo carmine)",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 44
+    },
+    {
+      "ins": "133",
+      "name": "Brilliant blue FCF",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 48
+    },
+    {
+      "ins": "140",
+      "name": "Chlorophylls",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 3
+    },
+    {
+      "ins": "141(i)",
+      "name": "Chlorophylls, copper complexes",
+      "groups": [
+        "CHLOROPHYLLS AND CHLOROPHYLLINS, COPPER COMPLEXES"
+      ],
+      "gmp_table": false,
+      "provision_count": 54
+    },
+    {
+      "ins": "141(ii)",
+      "name": "Chlorophyllin copper complexes, sodium and potassium salts",
+      "groups": [
+        "CHLOROPHYLLS AND CHLOROPHYLLINS, COPPER COMPLEXES"
+      ],
+      "gmp_table": false,
+      "provision_count": 54
+    },
+    {
+      "ins": "143",
+      "name": "Fast green FCF",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 32
+    },
+    {
+      "ins": "150a",
+      "name": "Caramel I – plain caramel",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 5
+    },
+    {
+      "ins": "150b",
+      "name": "Caramel II",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 2
+    },
+    {
+      "ins": "150c",
+      "name": "Caramel III - ammonia caramel",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 71
+    },
+    {
+      "ins": "150d",
+      "name": "Caramel IV - sulfite ammonia caramel",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 64
+    },
+    {
+      "ins": "160(b)",
+      "name": "Annatto",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 2
+    },
+    {
+      "ins": "160(b)(i)",
+      "name": "Annatto",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 2
+    },
+    {
+      "ins": "160(ii)",
+      "name": "Annatto",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 2
+    },
+    {
+      "ins": "160a(i",
+      "name": "beta-Carotenes,",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "160a(i)",
+      "name": "beta-Carotenes (synthetic)",
+      "groups": [
+        "CAROTENOIDS"
+      ],
+      "gmp_table": false,
+      "provision_count": 70
+    },
+    {
+      "ins": "160a(ii)",
+      "name": "beta-Carotenes, vegetable",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 73
+    },
+    {
+      "ins": "160a(iii)",
+      "name": "beta-Carotenes (Blakeslea trispora)",
+      "groups": [
+        "CAROTENOIDS"
+      ],
+      "gmp_table": false,
+      "provision_count": 70
+    },
+    {
+      "ins": "160b",
+      "name": "Annatto",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 6
+    },
+    {
+      "ins": "160b(i)",
+      "name": "Annatto",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 21
+    },
+    {
+      "ins": "160b(i)and(ii)",
+      "name": "Annatto",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "160b(ii)",
+      "name": "Annatto",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 20
+    },
+    {
+      "ins": "160c",
+      "name": "Paprika extract",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 2
+    },
+    {
+      "ins": "160c(i)",
+      "name": "Paprika oleoresin",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 8
+    },
+    {
+      "ins": "160d(i)",
+      "name": "Lycopene, synthetic",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "160d(ii)",
+      "name": "Lycopene, tomato",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "160d(iii)",
+      "name": "Lycopene, Blakeslea trispora",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "160e",
+      "name": "beta-apo-8’-Carotenal",
+      "groups": [
+        "CAROTENOIDS"
+      ],
+      "gmp_table": false,
+      "provision_count": 72
+    },
+    {
+      "ins": "160f",
+      "name": "beta-apo-8’-Carotenoic acid, ethyl ester",
+      "groups": [
+        "CAROTENOIDS"
+      ],
+      "gmp_table": false,
+      "provision_count": 71
+    },
+    {
+      "ins": "161a(ii)",
+      "name": "beta-Carotenes, vegetable",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "161g",
+      "name": "Canthaxanthin",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 47
+    },
+    {
+      "ins": "162",
+      "name": "Beet red",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "163(i)",
+      "name": "Anthocyanins",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "163(ii)",
+      "name": "Grape skin extract",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 46
+    },
+    {
+      "ins": "163(iii)",
+      "name": "Anthocyanins",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "170",
+      "name": "Calcium carbonate",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "170(i)",
+      "name": "Calcium carbonate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 17
+    },
+    {
+      "ins": "171",
+      "name": "Titanium dioxide",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 1
+    },
+    {
+      "ins": "174",
+      "name": "Silver (colour)",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "175",
+      "name": "Gold (colour)",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "181",
+      "name": "Tannins",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "200",
+      "name": "Sorbic acid",
+      "groups": [
+        "SORBATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 84
+    },
+    {
+      "ins": "201",
+      "name": "Sodium sorbate",
+      "groups": [
+        "SORBATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 84
+    },
+    {
+      "ins": "202",
+      "name": "Potassium sorbate",
+      "groups": [
+        "SORBATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 84
+    },
+    {
+      "ins": "203",
+      "name": "Calcium sorbate",
+      "groups": [
+        "SORBATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 84
+    },
+    {
+      "ins": "210",
+      "name": "Benzoic acid",
+      "groups": [
+        "BENZOATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 63
+    },
+    {
+      "ins": "211",
+      "name": "Sodium benzoate",
+      "groups": [
+        "BENZOATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 61
+    },
+    {
+      "ins": "212",
+      "name": "Potassium benzoate",
+      "groups": [
+        "BENZOATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 61
+    },
+    {
+      "ins": "213",
+      "name": "Calcium benzoate",
+      "groups": [
+        "BENZOATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 61
+    },
+    {
+      "ins": "214",
+      "name": "Ethyl para-hydroxybenzoate",
+      "groups": [
+        "HYDROXYBENZOATES, PARA-"
+      ],
+      "gmp_table": false,
+      "provision_count": 41
+    },
+    {
+      "ins": "218",
+      "name": "Methyl para-hydroxybenzoate",
+      "groups": [
+        "HYDROXYBENZOATES, PARA-"
+      ],
+      "gmp_table": false,
+      "provision_count": 41
+    },
+    {
+      "ins": "220",
+      "name": "Sulfur dioxide",
+      "groups": [
+        "SULFITES"
+      ],
+      "gmp_table": false,
+      "provision_count": 69
+    },
+    {
+      "ins": "221",
+      "name": "Sodium sulfite",
+      "groups": [
+        "SULFITES"
+      ],
+      "gmp_table": false,
+      "provision_count": 62
+    },
+    {
+      "ins": "222",
+      "name": "Sodium hydrogen sulfite",
+      "groups": [
+        "SULFITES"
+      ],
+      "gmp_table": false,
+      "provision_count": 62
+    },
+    {
+      "ins": "223",
+      "name": "Sodium disulfite",
+      "groups": [
+        "SULFITES"
+      ],
+      "gmp_table": false,
+      "provision_count": 62
+    },
+    {
+      "ins": "224",
+      "name": "Potassium metabisulfite",
+      "groups": [
+        "SULFITES"
+      ],
+      "gmp_table": false,
+      "provision_count": 62
+    },
+    {
+      "ins": "225",
+      "name": "Potassium sulfite",
+      "groups": [
+        "SULFITES"
+      ],
+      "gmp_table": false,
+      "provision_count": 62
+    },
+    {
+      "ins": "227",
+      "name": "Calcium hydrogen sulfite",
+      "groups": [
+        "SULFITES"
+      ],
+      "gmp_table": false,
+      "provision_count": 63
+    },
+    {
+      "ins": "228",
+      "name": "Potassium hydrogen sulfite",
+      "groups": [
+        "SULFITES"
+      ],
+      "gmp_table": false,
+      "provision_count": 62
+    },
+    {
+      "ins": "231",
+      "name": "ortho- Phenylphenol",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "232",
+      "name": "Sodium ortho- phenylphenol",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "234",
+      "name": "Nisin",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 14
+    },
+    {
+      "ins": "235",
+      "name": "Natamycin (Pimaricin)",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 11
+    },
+    {
+      "ins": "239",
+      "name": "Hexamethylene tetramine",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "242",
+      "name": "Dimethyl dicarbonate",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 6
+    },
+    {
+      "ins": "243",
+      "name": "Lauric arginate ethyl ester",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 27
+    },
+    {
+      "ins": "249",
+      "name": "Potassium nitrite",
+      "groups": [
+        "NITRITES"
+      ],
+      "gmp_table": false,
+      "provision_count": 3
+    },
+    {
+      "ins": "250",
+      "name": "Sodium nitrite",
+      "groups": [
+        "NITRITES"
+      ],
+      "gmp_table": false,
+      "provision_count": 3
+    },
+    {
+      "ins": "260",
+      "name": "Acetic acid, glacial",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 10
+    },
+    {
+      "ins": "261",
+      "name": "Potassium acetates",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "262(i)",
+      "name": "Sodium acetate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 6
+    },
+    {
+      "ins": "262(ii)",
+      "name": "Sodium di acetate",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 2
+    },
+    {
+      "ins": "263",
+      "name": "Calcium acetate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 1
+    },
+    {
+      "ins": "270",
+      "name": "Lactic acid, L-, D- and DL-",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 13
+    },
+    {
+      "ins": "280",
+      "name": "Propionic acid",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 4
+    },
+    {
+      "ins": "281",
+      "name": "Sodium propionate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 4
+    },
+    {
+      "ins": "282",
+      "name": "Calcium propionate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 4
+    },
+    {
+      "ins": "283",
+      "name": "Potassium propionate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 2
+    },
+    {
+      "ins": "290",
+      "name": "Carbon dioxide",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 14
+    },
+    {
+      "ins": "296",
+      "name": "Malic acid, DL-",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 19
+    },
+    {
+      "ins": "297",
+      "name": "Fumaric acid",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 6
+    },
+    {
+      "ins": "300",
+      "name": "Ascorbic acid, L-",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 21
+    },
+    {
+      "ins": "301",
+      "name": "Sodium ascorbate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 9
+    },
+    {
+      "ins": "302",
+      "name": "Calcium ascorbate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 7
+    },
+    {
+      "ins": "303",
+      "name": "Potassium ascorbate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 1
+    },
+    {
+      "ins": "304",
+      "name": "Ascorbyl palmitate",
+      "groups": [
+        "ASCORBYL ESTERS"
+      ],
+      "gmp_table": false,
+      "provision_count": 36
+    },
+    {
+      "ins": "305",
+      "name": "Ascorbyl stearate",
+      "groups": [
+        "ASCORBYL ESTERS"
+      ],
+      "gmp_table": false,
+      "provision_count": 35
+    },
+    {
+      "ins": "307",
+      "name": "Tocopherol",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 2
+    },
+    {
+      "ins": "307a",
+      "name": "d-alpha-Tocopherol",
+      "groups": [
+        "TOCOPHEROLS"
+      ],
+      "gmp_table": false,
+      "provision_count": 18
+    },
+    {
+      "ins": "307b",
+      "name": "Tocopherol concentrate, mixed",
+      "groups": [
+        "TOCOPHEROLS"
+      ],
+      "gmp_table": false,
+      "provision_count": 16
+    },
+    {
+      "ins": "307c",
+      "name": "dl-alpha-Tocopherol",
+      "groups": [
+        "TOCOPHEROLS"
+      ],
+      "gmp_table": false,
+      "provision_count": 16
+    },
+    {
+      "ins": "310",
+      "name": "Propyl gallate",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 29
+    },
+    {
+      "ins": "311",
+      "name": "Gallate(octyl/ ethyl/dodecyl)",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "312",
+      "name": "Gallate(octyl/ ethyl/dodecyl)",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "313",
+      "name": "Gallate(octyl/ ethyl/dodecyl)",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "314",
+      "name": "Guaiac resin",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 5
+    },
+    {
+      "ins": "315",
+      "name": "Erythorbic acid (Isoascorbic acid)",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 1
+    },
+    {
+      "ins": "316",
+      "name": "Sodium erythorbate (Sodium isoascorbate)",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "319",
+      "name": "Tertiary butylhydroquinon e (TBHQ)",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 21
+    },
+    {
+      "ins": "320",
+      "name": "Butylated hydroxyanisole (BHA)",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 29
+    },
+    {
+      "ins": "321",
+      "name": "Butylated hydroxytoluene (BHT)",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 25
+    },
+    {
+      "ins": "322(i)",
+      "name": "Lecithins",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 17
+    },
+    {
+      "ins": "322(ii)",
+      "name": "Lecithins",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 15
+    },
+    {
+      "ins": "325",
+      "name": "Sodium lactate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 7
+    },
+    {
+      "ins": "326",
+      "name": "Potassium lactate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 2
+    },
+    {
+      "ins": "327",
+      "name": "Calcium lactate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 6
+    },
+    {
+      "ins": "329",
+      "name": "Magnesium lactate, DL-",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "330",
+      "name": "Citric acid",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 28
+    },
+    {
+      "ins": "331",
+      "name": "Sodium citrates",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "331(i)",
+      "name": "Sodium dihydrogen citrate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 14
+    },
+    {
+      "ins": "331(iii)",
+      "name": "Trisodium citrate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 14
+    },
+    {
+      "ins": "332",
+      "name": "Potassium citrates",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "332(i)",
+      "name": "Potassium dihydrogen citrate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 12
+    },
+    {
+      "ins": "332(ii)",
+      "name": "Tripotassium citrate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 10
+    },
+    {
+      "ins": "333",
+      "name": "Calcium citrates",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "333(iii)",
+      "name": "Tricalcium citrate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 2
+    },
+    {
+      "ins": "334",
+      "name": "Tartric acid",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 27
+    },
+    {
+      "ins": "336",
+      "name": "Potassium-D,L-, L(+)- tartrate, Potassium bitartrate",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "338",
+      "name": "Phosphoric acid",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 108
+    },
+    {
+      "ins": "339",
+      "name": "Sodium salts of mono/di/poly phosphoric acid",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "339(i)",
+      "name": "Sodium hydrogen phosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 104
+    },
+    {
+      "ins": "339(ii)",
+      "name": "Disodium hydrogen phosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 104
+    },
+    {
+      "ins": "339(iii)",
+      "name": "Trisodium orthophosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 104
+    },
+    {
+      "ins": "340",
+      "name": "Potassium salts of mono/di/poly phosphoric acid",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "340(i)",
+      "name": "Potassium dihydrogen phosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 104
+    },
+    {
+      "ins": "340(ii)",
+      "name": "Dipotassium hydrogen phosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 104
+    },
+    {
+      "ins": "340(iii)",
+      "name": "Tripotassium ydrogen phosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 104
+    },
+    {
+      "ins": "341",
+      "name": "Acid calcium phosphate",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 2
+    },
+    {
+      "ins": "341(i)",
+      "name": "Monocalcium orthophosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 105
+    },
+    {
+      "ins": "341(ii)",
+      "name": "Calcium hydrogen phosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 104
+    },
+    {
+      "ins": "341(iii)",
+      "name": "Tricalcium phosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 104
+    },
+    {
+      "ins": "342(i)",
+      "name": "Ammonium dihydrogen phosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 105
+    },
+    {
+      "ins": "342(ii)",
+      "name": "Diammonium Hydrogen phosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 105
+    },
+    {
+      "ins": "343(i)",
+      "name": "Magnesium phosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 104
+    },
+    {
+      "ins": "343(ii)",
+      "name": "Dimagnesium hydrogen phosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 105
+    },
+    {
+      "ins": "343(iii)",
+      "name": "Trimagnesium phosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 104
+    },
+    {
+      "ins": "350(i)",
+      "name": "Sodium hydrogen DL-malate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "350(ii)",
+      "name": "Sodium DL-malate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 2
+    },
+    {
+      "ins": "351(ii)",
+      "name": "Potassium malate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "352(ii)",
+      "name": "Calcium malate, DL-",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "353",
+      "name": "Metatartaric acid",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "354",
+      "name": "Calcium tartrate",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "355",
+      "name": "Adipic acid",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "365",
+      "name": "Sodium fumarates",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 6
+    },
+    {
+      "ins": "380",
+      "name": "Triammonium citrate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "381",
+      "name": "Ferric ammonium citrate",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "384",
+      "name": "Isopropyl citrate mixture",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 6
+    },
+    {
+      "ins": "386",
+      "name": "ETHYLENE DIAMINE TETRA ACETATES",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "388",
+      "name": "Thiodipropionic acid",
+      "groups": [
+        "THIODIPROPIONATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 5
+    },
+    {
+      "ins": "389",
+      "name": "Dilauryl thiodipropionate",
+      "groups": [
+        "THIODIPROPIONATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 5
+    },
+    {
+      "ins": "400",
+      "name": "Alginic acid",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 16
+    },
+    {
+      "ins": "401",
+      "name": "Sodium alginate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 17
+    },
+    {
+      "ins": "402",
+      "name": "Potassium alginate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 8
+    },
+    {
+      "ins": "403",
+      "name": "Ammonium alginate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 5
+    },
+    {
+      "ins": "404",
+      "name": "Calcium alginate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 13
+    },
+    {
+      "ins": "405",
+      "name": "Propylene glycol alginate",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 20
+    },
+    {
+      "ins": "406",
+      "name": "Agar",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 11
+    },
+    {
+      "ins": "407",
+      "name": "Carrageenan",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 12
+    },
+    {
+      "ins": "407a",
+      "name": "Processed eucheuma seaweed",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 13
+    },
+    {
+      "ins": "410",
+      "name": "Carob bean gum",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 13
+    },
+    {
+      "ins": "412",
+      "name": "Guar gum",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 13
+    },
+    {
+      "ins": "413",
+      "name": "Tragacanth gum",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 11
+    },
+    {
+      "ins": "414",
+      "name": "Gum arabic (Acacia gum)",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 14
+    },
+    {
+      "ins": "415",
+      "name": "Xanthan gum",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 14
+    },
+    {
+      "ins": "416",
+      "name": "Karaya gum",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 12
+    },
+    {
+      "ins": "417",
+      "name": "Tara gum",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 9
+    },
+    {
+      "ins": "418",
+      "name": "Gellan gum",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 13
+    },
+    {
+      "ins": "420(i)",
+      "name": "Sorbitol",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 1
+    },
+    {
+      "ins": "420(ii)",
+      "name": "Sorbitol syrup",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 1
+    },
+    {
+      "ins": "421",
+      "name": "Mannitol",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 8
+    },
+    {
+      "ins": "422",
+      "name": "Glycerol",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 3
+    },
+    {
+      "ins": "424",
+      "name": "Curdlan",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 1
+    },
+    {
+      "ins": "425",
+      "name": "Konjac flour",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 8
+    },
+    {
+      "ins": "427",
+      "name": "Cassia gum",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "432",
+      "name": "Polyoxyethylene (20) sorbitan monolaurate",
+      "groups": [
+        "POLYSORBATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 52
+    },
+    {
+      "ins": "433",
+      "name": "Polyoxyethylene (20) sorbitan monooleate",
+      "groups": [
+        "POLYSORBATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 50
+    },
+    {
+      "ins": "434",
+      "name": "Polyoxyethylene (20) sorbitan monopalmitate",
+      "groups": [
+        "POLYSORBATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 50
+    },
+    {
+      "ins": "435",
+      "name": "Polyoxyethylene (20) sorbitan monostearate",
+      "groups": [
+        "POLYSORBATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 52
+    },
+    {
+      "ins": "436",
+      "name": "Polyoxyethylene sorbitan tristearate",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 2
+    },
+    {
+      "ins": "440",
+      "name": "Pectins",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 19
+    },
+    {
+      "ins": "442",
+      "name": "Ammonium salts of phosphatidic acid",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 6
+    },
+    {
+      "ins": "444",
+      "name": "Sucrose acetate isobutyrate",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "445(iii)",
+      "name": "Glycerol ester of wood rosin",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 7
+    },
+    {
+      "ins": "450(i",
+      "name": "Sodium salts of mono/di/poly phosphoric acid",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "450(i)",
+      "name": "Disodium diphosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 105
+    },
+    {
+      "ins": "450(ii)",
+      "name": "Trisodium diphosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 104
+    },
+    {
+      "ins": "450(iii)",
+      "name": "Tetrasodium diphosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 104
+    },
+    {
+      "ins": "450(iv)",
+      "name": "Potassium salts of mono/di/poly phosphoric acid",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "450(ix)",
+      "name": "Magnesium dihydrogen diphosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 104
+    },
+    {
+      "ins": "450(v)",
+      "name": "Tetrapotassium diphosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 105
+    },
+    {
+      "ins": "450(vi)",
+      "name": "Dicalcium diphosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 104
+    },
+    {
+      "ins": "450(vii)",
+      "name": "Calcium dihydrogen diphosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 104
+    },
+    {
+      "ins": "451(i)",
+      "name": "Pentasodium triphosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 104
+    },
+    {
+      "ins": "451(ii)",
+      "name": "Pentapotassium triphosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 105
+    },
+    {
+      "ins": "452(i)",
+      "name": "Sodium polyphosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 106
+    },
+    {
+      "ins": "452(ii)",
+      "name": "Potassium polyphosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 104
+    },
+    {
+      "ins": "452(iii)",
+      "name": "Sodium calcium polyphosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 104
+    },
+    {
+      "ins": "452(iv)",
+      "name": "Calcium polyphosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 104
+    },
+    {
+      "ins": "452(v)",
+      "name": "Ammonium polyphosphate",
+      "groups": [
+        "PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 104
+    },
+    {
+      "ins": "457",
+      "name": "Cyclodextrin, alpha-",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "458",
+      "name": "Cyclodextrin, gamma-",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "459",
+      "name": "Cyclodextrin, beta-",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 4
+    },
+    {
+      "ins": "460(i)",
+      "name": "Microcrystalline cellulose (Cellulose gel)",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 12
+    },
+    {
+      "ins": "460(ii)",
+      "name": "Powdered cellulose",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 9
+    },
+    {
+      "ins": "461",
+      "name": "Methyl cellulose",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 7
+    },
+    {
+      "ins": "462",
+      "name": "Ethyl cellulose",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "463",
+      "name": "Hydroxypropyl cellulose",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 8
+    },
+    {
+      "ins": "464",
+      "name": "Hydroxypropyl methyl cellulose",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 9
+    },
+    {
+      "ins": "465",
+      "name": "Methyl ethyl cellulose",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 8
+    },
+    {
+      "ins": "466",
+      "name": "Carboxymethyl cellulose",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 15
+    },
+    {
+      "ins": "467",
+      "name": "Ethyl hydroxyethyl cellulose",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "468",
+      "name": "Cross-linked sodium carboxymethyl cellulose (Cross-linked- cellulose gum)",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "469",
+      "name": "Sodium carboxymethyl cellulose, enzymatically hydrolysed (Cellulose gum, enzymatically hydrolyzed)",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 1
+    },
+    {
+      "ins": "470(i)",
+      "name": "Salts of myristic, palmitic and stearic acids with ammonia, calcium, potassium and sodium",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 11
+    },
+    {
+      "ins": "470(ii)",
+      "name": "Salts of oleic acid with calcium, potassium and sodium",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 7
+    },
+    {
+      "ins": "470(iii)",
+      "name": "Magnesium stearate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "471",
+      "name": "Mono- and di-glycerides of fatty acids",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 12
+    },
+    {
+      "ins": "472a",
+      "name": "Acetic and fatty acid esters of glycerol",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 8
+    },
+    {
+      "ins": "472b",
+      "name": "Lactic and fatty acid esters of glycerol",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 9
+    },
+    {
+      "ins": "472c",
+      "name": "Citric and fatty acid esters of glycerol",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 9
+    },
+    {
+      "ins": "472e",
+      "name": "Diacetyltartaric and fatty acid esters of glycerol",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 56
+    },
+    {
+      "ins": "473",
+      "name": "Sucrose esters of fatty acids",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 11
+    },
+    {
+      "ins": "473a",
+      "name": "Sucrose oligoesters, Type I and Type II",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 5
+    },
+    {
+      "ins": "474",
+      "name": "Sucroglycerides",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 27
+    },
+    {
+      "ins": "475",
+      "name": "Poly glycerol esters of fatty acid",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 14
+    },
+    {
+      "ins": "476",
+      "name": "Polyglycerol esters of interesterified ricinoleic acid",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 8
+    },
+    {
+      "ins": "477",
+      "name": "Propylene glycol esters of fatty acids",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 24
+    },
+    {
+      "ins": "479",
+      "name": "Thermally oxidized soya bean oil interacted with mono- and diglycerides of fatty acids",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "481(i)",
+      "name": "Sodium stearoyl lactylate",
+      "groups": [
+        "STEAROYL LACTYLATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 6
+    },
+    {
+      "ins": "482(i)",
+      "name": "Calcium stearoyl lactylate",
+      "groups": [
+        "STEAROYL LACTYLATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 5
+    },
+    {
+      "ins": "482(ii)",
+      "name": "Calcium stearoyl-2- lactyalate",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "484",
+      "name": "Stearyl citrate",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 5
+    },
+    {
+      "ins": "491",
+      "name": "Sorbitan monostearate",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 2
+    },
+    {
+      "ins": "500(i)",
+      "name": "Sodium carbonate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 10
+    },
+    {
+      "ins": "500(ii)",
+      "name": "Sodium hydrogen carbonate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 8
+    },
+    {
+      "ins": "500(iii)",
+      "name": "Sodium sesquicarbonate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 3
+    },
+    {
+      "ins": "501",
+      "name": "Potassium carbonate",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 2
+    },
+    {
+      "ins": "501(i)",
+      "name": "Potassium carbonate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 9
+    },
+    {
+      "ins": "501(ii)",
+      "name": "Potassium hydrogen carbonate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 4
+    },
+    {
+      "ins": "503(i)",
+      "name": "Ammonium carbonate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 1
+    },
+    {
+      "ins": "503(ii)",
+      "name": "Ammonium hydrogen carbonate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "504(i)",
+      "name": "Magnesium carbonate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 8
+    },
+    {
+      "ins": "504(ii)",
+      "name": "Magnesium hydroxide carbonate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 6
+    },
+    {
+      "ins": "507",
+      "name": "Hydrochloric acid",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "508",
+      "name": "Potassium chloride",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 6
+    },
+    {
+      "ins": "509",
+      "name": "Calcium chloride",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 9
+    },
+    {
+      "ins": "510",
+      "name": "Ammonium chloride",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "511",
+      "name": "Magnesium chloride",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 7
+    },
+    {
+      "ins": "512",
+      "name": "Stannous chloride",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 3
+    },
+    {
+      "ins": "514(i)",
+      "name": "Sodium sulfate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "514(ii)",
+      "name": "Sodium hydrogen sulfate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "515(i)",
+      "name": "Potassium sulfate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "515(ii)",
+      "name": "Potassium hydrogen sulfate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "516",
+      "name": "Calcium sulfate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 2
+    },
+    {
+      "ins": "517",
+      "name": "Ammonium sulfate",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "518",
+      "name": "Magnesium sulfate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "519",
+      "name": "Copper sulphate (and Copper citrate)",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "523",
+      "name": "Aluminium ammonium sulfate",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 7
+    },
+    {
+      "ins": "524",
+      "name": "Sodium hydroxide",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 3
+    },
+    {
+      "ins": "525",
+      "name": "Potassium hydroxide",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 1
+    },
+    {
+      "ins": "526",
+      "name": "Calcium hydroxide",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 3
+    },
+    {
+      "ins": "527",
+      "name": "Ammonium hydroxide",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 1
+    },
+    {
+      "ins": "528",
+      "name": "Magnesium hydroxide",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 6
+    },
+    {
+      "ins": "529",
+      "name": "Calcium oxide",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 1
+    },
+    {
+      "ins": "530",
+      "name": "Magnesium oxide",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 2
+    },
+    {
+      "ins": "536",
+      "name": "Potassium ferrocyanide",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "539",
+      "name": "Sodium thiosulfate",
+      "groups": [
+        "SULFITES"
+      ],
+      "gmp_table": false,
+      "provision_count": 62
+    },
+    {
+      "ins": "541(i)",
+      "name": "Sodium aluminium phosphate, acidic",
+      "groups": [
+        "SODIUM ALUMINIUM PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 7
+    },
+    {
+      "ins": "541(ii)",
+      "name": "Sodium aluminium phosphate, basic",
+      "groups": [
+        "SODIUM ALUMINIUM PHOSPHATES"
+      ],
+      "gmp_table": false,
+      "provision_count": 7
+    },
+    {
+      "ins": "551",
+      "name": "Silicon dioxide, amorphous",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 5
+    },
+    {
+      "ins": "552",
+      "name": "Calcium silicate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 3
+    },
+    {
+      "ins": "553(i)",
+      "name": "Magnesium silicate, synthetic",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 3
+    },
+    {
+      "ins": "553(iii)",
+      "name": "Talc",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 1
+    },
+    {
+      "ins": "554",
+      "name": "Sodium aluminosilicate",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 10
+    },
+    {
+      "ins": "556",
+      "name": "Calcium aluminium silicate",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 4
+    },
+    {
+      "ins": "558",
+      "name": "Bentonite",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "559",
+      "name": "Aluminium silicate",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 3
+    },
+    {
+      "ins": "575",
+      "name": "Glucono delta-lactone",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 5
+    },
+    {
+      "ins": "576",
+      "name": "Sodium gluconate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 2
+    },
+    {
+      "ins": "577",
+      "name": "Potassium gluconate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "578",
+      "name": "Calcium gluconate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 2
+    },
+    {
+      "ins": "579",
+      "name": "Ferrous gluconate",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "580",
+      "name": "Magnesium gluconate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "585",
+      "name": "Ferrous lactate",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "620",
+      "name": "Glutamic acid, L(+)-",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "621",
+      "name": "Monosodium L-glutamate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 2
+    },
+    {
+      "ins": "622",
+      "name": "Monopotassium L-glutamate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "623",
+      "name": "Calcium di-L-glutamate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "624",
+      "name": "Monoammonium L-glutamate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "625",
+      "name": "Magnesium di-L-glutamate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "626",
+      "name": "Guanylic acid, 5'-",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "627",
+      "name": "Disodium 5'-guanylate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 2
+    },
+    {
+      "ins": "628",
+      "name": "Dipotassium 5'-guanylate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "629",
+      "name": "Calcium 5'-guanylate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "630",
+      "name": "Inosinic acid, 5'-",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "631",
+      "name": "Disodium 5'-inosinate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 2
+    },
+    {
+      "ins": "632",
+      "name": "Potassium 5’-inosinate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "633",
+      "name": "Calcium 5'-inosinate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "634",
+      "name": "Calcium 5'-ribonucleotides",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 2
+    },
+    {
+      "ins": "635",
+      "name": "Disodium 5'-ribonucleotides",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 2
+    },
+    {
+      "ins": "900a",
+      "name": "Polydimethylsilox ane",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 29
+    },
+    {
+      "ins": "901",
+      "name": "Beeswax",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 12
+    },
+    {
+      "ins": "902",
+      "name": "Candelilla wax",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 12
+    },
+    {
+      "ins": "903",
+      "name": "Carnauba wax",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 14
+    },
+    {
+      "ins": "904",
+      "name": "Shellac, bleached",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 12
+    },
+    {
+      "ins": "905c(i)",
+      "name": "Microcrystalline wax",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 6
+    },
+    {
+      "ins": "905d",
+      "name": "Mineral oil, high viscosity",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 9
+    },
+    {
+      "ins": "905e",
+      "name": "Mineral oil, medium and",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 6
+    },
+    {
+      "ins": "907",
+      "name": "Hydrogenated poly-1-decenes",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "918",
+      "name": "Nitrogen",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 2
+    },
+    {
+      "ins": "920",
+      "name": "L- Cysteine monohydrochlo ride",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "923",
+      "name": "Ammonium persulfate",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "928",
+      "name": "Benzoyl peroxide",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 4
+    },
+    {
+      "ins": "938",
+      "name": "Argon",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "941",
+      "name": "Nitrogen",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 9
+    },
+    {
+      "ins": "942",
+      "name": "Nitrous oxide",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 4
+    },
+    {
+      "ins": "944",
+      "name": "Propane",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "948",
+      "name": "Oxygen",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "950",
+      "name": "Acesulfame potassium",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 56
+    },
+    {
+      "ins": "951",
+      "name": "Aspartame",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 58
+    },
+    {
+      "ins": "953",
+      "name": "Isomalt (Hydrogenated isomaltulose)",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 1
+    },
+    {
+      "ins": "954(i)",
+      "name": "Saccharin",
+      "groups": [
+        "SACCHARINS"
+      ],
+      "gmp_table": false,
+      "provision_count": 54
+    },
+    {
+      "ins": "954(ii)",
+      "name": "Calcium saccharin",
+      "groups": [
+        "SACCHARINS"
+      ],
+      "gmp_table": false,
+      "provision_count": 54
+    },
+    {
+      "ins": "954(iii)",
+      "name": "Potassium saccharin",
+      "groups": [
+        "SACCHARINS"
+      ],
+      "gmp_table": false,
+      "provision_count": 54
+    },
+    {
+      "ins": "954(iv)",
+      "name": "Sodium saccharin",
+      "groups": [
+        "SACCHARINS"
+      ],
+      "gmp_table": false,
+      "provision_count": 54
+    },
+    {
+      "ins": "955",
+      "name": "Sucralose (Trichlorogalactos ucrose)",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 58
+    },
+    {
+      "ins": "957",
+      "name": "Thaumatin",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "960",
+      "name": "Steviol glycosides",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 33
+    },
+    {
+      "ins": "961",
+      "name": "Neotame",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 55
+    },
+    {
+      "ins": "962",
+      "name": "Aspartame- Acesulfame salt",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 17
+    },
+    {
+      "ins": "964",
+      "name": "Polyglycitol syrup",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "965(i)",
+      "name": "Maltitol",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 1
+    },
+    {
+      "ins": "965(ii)",
+      "name": "Maltitol syrup",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 1
+    },
+    {
+      "ins": "966",
+      "name": "Lactitol",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 1
+    },
+    {
+      "ins": "967",
+      "name": "Xylitol",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 1
+    },
+    {
+      "ins": "968",
+      "name": "Erythritol",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 1
+    },
+    {
+      "ins": "999(i)",
+      "name": "Quillaia extract type I",
+      "groups": [
+        "QUILLAIA EXTRACTS"
+      ],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "999(ii)",
+      "name": "Quillaia extract type 2",
+      "groups": [
+        "QUILLAIA EXTRACTS"
+      ],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "1100(i)",
+      "name": "alpha-Amylase from Aspergillus oryzae var.",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "1100(ii)",
+      "name": "alpha-Amylase from Bacillus stearothermophilus",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "1100(iii)",
+      "name": "alpha-Amylase from Bacillus subtilis",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "1100(iv)",
+      "name": "alpha-Amylase from Bacillus megaterium expressed in Bacillus subtilis",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "1100(v)",
+      "name": "alpha-Amylase from Bacillus stearothermophilus expressed in Bacillus subtilis",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "1100(vi)",
+      "name": "Carbohydrase from Bacillus licheniformis",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "1101(i)",
+      "name": "Protease",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "1101(ii)",
+      "name": "Papain",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "1101(iii)",
+      "name": "Bromelain",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "1102",
+      "name": "Glucose oxidase (Note FS01)",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "1104",
+      "name": "Lipases (Note FS02)",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "1105",
+      "name": "Lysozyme",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 6
+    },
+    {
+      "ins": "1200",
+      "name": "Polydextroses",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 4
+    },
+    {
+      "ins": "1201",
+      "name": "Polyvinylpyrro lidone",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 6
+    },
+    {
+      "ins": "1202",
+      "name": "Polyvinylpyrrolidone, insoluble",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 2
+    },
+    {
+      "ins": "1204",
+      "name": "Pullulan",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 2
+    },
+    {
+      "ins": "1400",
+      "name": "Dextrins, roasted starch",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 8
+    },
+    {
+      "ins": "1401",
+      "name": "Acid-treated starch",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 6
+    },
+    {
+      "ins": "1402",
+      "name": "Alkaline treated starch",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 5
+    },
+    {
+      "ins": "1403",
+      "name": "Bleached starch",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 4
+    },
+    {
+      "ins": "1404",
+      "name": "Oxidized starch",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 9
+    },
+    {
+      "ins": "1405",
+      "name": "Starches, enzyme treated",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 3
+    },
+    {
+      "ins": "1410",
+      "name": "Monostarch phosphate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 4
+    },
+    {
+      "ins": "1411",
+      "name": "Distarch glycerol",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "1412",
+      "name": "Distarch phosphate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 4
+    },
+    {
+      "ins": "1413",
+      "name": "Phosphated distarch phosphate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 7
+    },
+    {
+      "ins": "1414",
+      "name": "Acetylated distarch phosphate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 9
+    },
+    {
+      "ins": "1420",
+      "name": "Starch acetate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 2
+    },
+    {
+      "ins": "1422",
+      "name": "Acetylated distarch adipate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 5
+    },
+    {
+      "ins": "1432",
+      "name": "Distarch glycerol acetylated",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "1440",
+      "name": "Hydroxypropyl starch",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 10
+    },
+    {
+      "ins": "1442",
+      "name": "Hydroxypropyl distarch phosphate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 6
+    },
+    {
+      "ins": "1443",
+      "name": "Distarch glycerol",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    },
+    {
+      "ins": "1450",
+      "name": "Starch sodium octenyl succinate",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 3
+    },
+    {
+      "ins": "1451",
+      "name": "Acetylated oxidized starch",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "1503",
+      "name": "Castor Oil",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 3
+    },
+    {
+      "ins": "1504(i)",
+      "name": "Cyclotetraglucose",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "1504(ii)",
+      "name": "Cyclotetraglucose syrup",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "1505",
+      "name": "Triethyl citrate",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 4
+    },
+    {
+      "ins": "1518",
+      "name": "Triacetin",
+      "groups": [],
+      "gmp_table": true,
+      "provision_count": 0
+    },
+    {
+      "ins": "1520",
+      "name": "Propylene glycol",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 2
+    },
+    {
+      "ins": "1521",
+      "name": "Polyethylene glycol",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 4
+    },
+    {
+      "ins": "319950",
+      "name": "Tertiary butylhydroquin one Acesulfame potassium",
+      "groups": [],
+      "gmp_table": false,
+      "provision_count": 1
+    }
+  ]
+}

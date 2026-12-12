@@ -175,7 +175,10 @@ export default function HomePage() {
             Annexure-1 groups, and GMP exclusions from Appendix A (Version 2, 04.11.2024).
           </p>
           <div className="hero-actions">
-            <Link to="/playground" className="btn btn-primary">
+            <Link to="/ins-number-list" className="btn btn-primary">
+              INS number list of FSSAI permitted food additives
+            </Link>
+            <Link to="/playground" className="btn btn-secondary">
               Open API Playground
             </Link>
             <Link to="/docs" className="btn btn-secondary">

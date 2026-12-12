@@ -35,6 +35,22 @@ const snapshot = {
 
 await fs.mkdir(path.dirname(outPath), { recursive: true });
 await fs.writeFile(outPath, `${JSON.stringify(snapshot, null, 2)}\n`);
+
+const insList = {
+  meta: fssai.provenance(),
+  additives: fssai.additives.map((a) => ({
+    ins: a.ins,
+    name: a.name,
+    groups: a.groups || [],
+    gmp_table: Boolean(a.gmp_table),
+    provision_count: a.provision_count || 0,
+  })),
+};
+
+await fs.writeFile(
+  path.join(frontendDir, 'src', 'generated', 'ins-number-list.json'),
+  `${JSON.stringify(insList, null, 2)}\n`,
+);
 console.log(
   `[snapshot] Wrote ${topCategories.length} top categories, ${featuredAdditives.length} featured INS profiles, ${sampleCategoryLookup.direct_count} sample 1.1.2 provisions.`,
 );
