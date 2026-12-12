@@ -34,8 +34,8 @@ export const GUIDES = [
   {
     id: 'food-category-hierarchy-and-gmp-exclusions',
     title: 'Food Category Hierarchy (1.0–16.0) and Annex-to-GMP Exclusions',
-    seoTitle: 'Food Category Hierarchy & GMP Exclusions — FSSAI API',
-    summary: `How FSSAI’s ${counts.categories}-node food category tree resolves parent inheritance, ${counts.gmp_additives} GMP Table additives, and ${counts.gmp_exclusions} Annex-to-GMP exclusions.`,
+    seoTitle: 'FSSAI Food Category List (1.0 to 16.0) Explained',
+    summary: `Lists FSSAI’s ${counts.categories} food categories (1.0 to 16.0), parent inheritance rules, ${counts.gmp_additives} GMP Table additives, and ${counts.gmp_exclusions} Annex-to-GMP exclusions.`,
     readTime: '5 min read',
     category: 'Regulatory Model',
     date: '2026-11-30',
