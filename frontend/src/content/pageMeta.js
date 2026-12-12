@@ -1,8 +1,8 @@
 export const PAGE_META = {
   '/': {
-    title: 'India FSSAI Additives API — Free INS & Category Limits',
+    title: 'FSSAI Food Additives API — INS Number List, Free',
     description:
-      'Look up permitted INS food additives, maximum mg/kg limits, Annexure-1 groups, and GMP exclusions across India’s FSSAI Food Category System (1.0–16.0).',
+      'Free, keyless API for FSSAI permitted food additives: the INS number list, maximum limits in mg/kg by food category, and GMP rules. JSON.',
   },
   '/docs': {
     title: 'API Documentation — India FSSAI Additives API',

@@ -71,7 +71,7 @@ const plain = (html) =>
 
 test('SSR renders every primary route cleanly with exactly one h1 and real snapshot counts', () => {
   const checks = [
-    { route: '/', expected: 'FSSAI Food Categories & Permitted Additives' },
+    { route: '/', expected: 'FSSAI Permitted Food Additives and INS Number API' },
     { route: '/docs', expected: 'API Documentation' },
     { route: '/playground', expected: 'Interactive API Playground' },
     { route: '/guides', expected: String(snap.meta.counts.additives) },

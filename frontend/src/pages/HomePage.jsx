@@ -169,7 +169,7 @@ export default function HomePage() {
     <div className="container page-stack">
       <section className="hero-panel">
         <div className="hero-copy">
-          <h1>FSSAI Food Categories &amp; Permitted Additives (INS) API</h1>
+          <h1>FSSAI Permitted Food Additives and INS Number API</h1>
           <p className="hero-lead">
             Keyless JSON lookup for India’s official FSSAI Food Category System (1.0–16.0), INS additive maximum limits,
             Annexure-1 groups, and GMP exclusions from Appendix A (Version 2, 04.11.2024).
